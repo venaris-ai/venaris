@@ -5,14 +5,16 @@ import { supabaseServer } from "@/lib/supabaseServer";
 import { assertNotDemoWrite, requireOrganizationRole } from "@/lib/auth";
 import { canCreateCamera } from "@/lib/billing/subscriptionPolicy";
 import { getLanguageFromRequest, type AppLanguage } from "@/lib/i18n";
+import { normalizeCameraImei } from "@/lib/cameraImei.mjs";
 
-type Method = "smtp" | "ftp" | "manual";
+type Method = "smtp" | "ftp" | "ftps" | "manual";
 
 type Payload = {
   cameraName: string;
   method: Method;
   vendor: string;
   externalKey?: string | null;
+  imei?: string | null;
   revierId?: string | null;
   locationName?: string | null;
   latitude?: number | null;
@@ -39,9 +41,11 @@ type SubscriptionPolicyRow = {
   max_members: number;
 };
 
-const METHODS = new Set<Method>(["smtp", "ftp", "manual"]);
+const METHODS = new Set<Method>(["smtp", "ftp", "ftps", "manual"]);
 const FTP_PUBLIC_HOST = process.env.FTP_PUBLIC_HOST || "159.69.109.128";
 const FTP_PUBLIC_PORT = Number(process.env.FTP_PUBLIC_PORT || "21");
+const FTPS_PUBLIC_HOST = process.env.FTPS_PUBLIC_HOST || "cams.venaris.io";
+const FTPS_PUBLIC_PORT = Number(process.env.FTPS_PUBLIC_PORT || "21");
 
 const HETZNER_PROVISIONER_URL = process.env.HETZNER_PROVISIONER_URL || "";
 const HETZNER_PROVISIONER_TOKEN = process.env.HETZNER_PROVISIONER_TOKEN || "";
@@ -64,6 +68,10 @@ function t(language: AppLanguage) {
         provisioningFailed: "provisioning failed",
         noProvisioningResult: "no provisioning result",
         ftpProvisioningFailed: "ftp provisioning failed",
+        ftpsProvisioningFailed: "ftps provisioning failed",
+        invalidImei: "IMEI must contain exactly 15 digits",
+        imeiRequired: "IMEI is required for ZEISS SMTP cameras",
+        duplicateImei: "This IMEI is already assigned to another camera",
         missingFtpRoutingValues: "missing ftp routing values",
         unexpectedError: "unexpected error",
       }
@@ -83,6 +91,10 @@ function t(language: AppLanguage) {
         provisioningFailed: "Provisioning fehlgeschlagen",
         noProvisioningResult: "kein Provisioning-Ergebnis",
         ftpProvisioningFailed: "FTP-Provisioning fehlgeschlagen",
+        ftpsProvisioningFailed: "FTPS-Provisioning fehlgeschlagen",
+        invalidImei: "Die IMEI muss genau 15 Ziffern enthalten",
+        imeiRequired: "Für ZEISS-Kameras mit SMTP ist eine IMEI erforderlich",
+        duplicateImei: "Diese IMEI ist bereits einer anderen Kamera zugeordnet",
         missingFtpRoutingValues: "fehlende FTP-Routing-Werte",
         unexpectedError: "unerwarteter Fehler",
       };
@@ -107,6 +119,7 @@ async function updateProvisioningStatus(params: {
   ftpHost?: string | null;
   ftpPort?: number | null;
   ftpPassword?: string | null;
+  ftpsPasswordEncrypted?: string | null;
   provisionedAt?: string | null;
   deprovisionedAt?: string | null;
   lastProvisioningError?: string | null;
@@ -122,6 +135,13 @@ async function updateProvisioningStatus(params: {
     update.ftp_host = params.ftpHost ?? null;
     update.ftp_port = params.ftpPort ?? null;
     update.ftp_password = params.ftpPassword ?? null;
+    update.provisioned_at = params.provisionedAt ?? null;
+    update.deprovisioned_at = params.deprovisionedAt ?? null;
+  }
+  if (params.method === "ftps") {
+    update.ftp_host = params.ftpHost ?? null;
+    update.ftp_port = params.ftpPort ?? null;
+    update.ftps_password_encrypted = params.ftpsPasswordEncrypted ?? null;
     update.provisioned_at = params.provisionedAt ?? null;
     update.deprovisioned_at = params.deprovisionedAt ?? null;
   }
@@ -174,6 +194,37 @@ async function provisionFtpOnHetzner(params: {
   }
 
   return resp.json().catch(() => ({}));
+
+async function provisionFtpsOnHetzner(params: {
+  technicalName: string;
+  ftpUsername: string;
+  ftpPassword: string;
+  ftpInboxPath: string;
+}) {
+  if (!HETZNER_PROVISIONER_URL || !HETZNER_PROVISIONER_TOKEN) {
+    throw new Error("missing HETZNER_PROVISIONER_URL or HETZNER_PROVISIONER_TOKEN");
+  }
+  const resp = await fetch(HETZNER_PROVISIONER_URL, {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      authorization: `Bearer ${HETZNER_PROVISIONER_TOKEN}`,
+    },
+    body: JSON.stringify({
+      action: "provision_ftps_camera",
+      technicalName: params.technicalName,
+      ftpUsername: params.ftpUsername,
+      ftpPassword: params.ftpPassword,
+      ftpInboxPath: params.ftpInboxPath,
+    }),
+    cache: "no-store",
+  });
+  if (!resp.ok) {
+    const text = await resp.text().catch(() => "");
+    throw new Error(`hetzner ftps provisioning failed ${resp.status}: ${text.slice(0, 800)}`);
+  }
+  return resp.json() as Promise<{ encryptedPassword?: string }>;
+}
 }
 
 export async function POST(req: NextRequest) {
@@ -219,16 +270,15 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const externalKey =
-      typeof body.externalKey === "string" ? body.externalKey.trim() : "";
+    const rawExternalKey = typeof body.externalKey === "string" ? body.externalKey.trim() : "";
     const isZeissSmtp = body.method === "smtp" && vendor.toUpperCase() === "ZEISS";
-
-    if (isZeissSmtp && !/^\d{15}$/.test(externalKey)) {
-      return NextResponse.json(
-        { error: text.invalidZeissImei },
-        { status: 400 }
-      );
-    }
+    const rawImei = typeof body.imei === "string" && body.imei.trim()
+      ? body.imei.trim()
+      : isZeissSmtp ? rawExternalKey : "";
+    const imei = rawImei ? normalizeCameraImei(rawImei) : null;
+    if (rawImei && !imei) return NextResponse.json({ error: text.invalidImei }, { status: 400 });
+    if (isZeissSmtp && !imei) return NextResponse.json({ error: text.imeiRequired }, { status: 400 });
+    const externalKey = isZeissSmtp ? imei ?? "" : rawExternalKey;
 
     const supabase = supabaseServer();
 
@@ -246,30 +296,12 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    if (isZeissSmtp) {
-      const { data: existingExternalKey, error: externalKeyLookupError } = await supabase
-        .from("camera_ingest_configs")
-        .select("camera_id")
-        .eq("method", "smtp")
-        .eq("is_active", true)
-        .eq("vendor", vendor)
-        .eq("external_key", externalKey)
-        .limit(1)
-        .maybeSingle();
-
-      if (externalKeyLookupError) {
-        return NextResponse.json(
-          { error: text.provisioningFailed, details: externalKeyLookupError.message },
-          { status: 500 }
-        );
-      }
-
-      if (existingExternalKey) {
-        return NextResponse.json(
-          { error: text.duplicateZeissImei },
-          { status: 409 }
-        );
-      }
+    if (imei) {
+      const { data: existingIdentifier, error: imeiLookupError } = await supabase
+        .from("camera_ingest_configs").select("camera_id").eq("is_active", true)
+        .or(`imei.eq.${imei},external_key.eq.${imei}`).limit(1).maybeSingle();
+      if (imeiLookupError) return NextResponse.json({ error: text.provisioningFailed, details: imeiLookupError.message }, { status: 500 });
+      if (existingIdentifier) return NextResponse.json({ error: text.duplicateImei }, { status: 409 });
     }
 
     if (
@@ -380,29 +412,15 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    if (isZeissSmtp) {
-      const { error: externalKeyUpdateError } = await supabase
-        .from("camera_ingest_configs")
-        .update({ external_key: externalKey })
-        .eq("camera_id", row.camera_id)
-        .eq("method", "smtp")
-        .eq("is_active", true);
-
-      if (externalKeyUpdateError) {
-        await updateProvisioningStatus({
-          cameraId: row.camera_id,
-          method: "smtp",
-          provisioningStatus: "failed",
-          lastProvisioningError: externalKeyUpdateError.message,
-        });
-
-        return NextResponse.json(
-          {
-            error: text.externalKeyUpdateFailed,
-            details: externalKeyUpdateError.message,
-          },
-          { status: 500 }
-        );
+    if (imei) {
+      const updates: Record<string, unknown> = { imei };
+      if (isZeissSmtp) updates.external_key = imei;
+      const { error: imeiUpdateError } = await supabase.from("camera_ingest_configs").update(updates)
+        .eq("camera_id", row.camera_id).eq("method", body.method).eq("is_active", true);
+      if (imeiUpdateError) {
+        await supabase.from("cameras").delete().eq("id", row.camera_id);
+        const duplicate = imeiUpdateError.code === "23505";
+        return NextResponse.json({ error: duplicate ? text.duplicateImei : text.externalKeyUpdateFailed, details: duplicate ? undefined : imeiUpdateError.message }, { status: duplicate ? 409 : 500 });
       }
     }
 
@@ -497,6 +515,24 @@ export async function POST(req: NextRequest) {
           },
           { status: 500 }
         );
+      }
+    }
+
+    if (body.method === "ftps") {
+      if (!row.ftp_username || !row.ftp_inbox_path) {
+        await updateProvisioningStatus({ cameraId: row.camera_id, method: "ftps", provisioningStatus: "failed", ftpHost: FTPS_PUBLIC_HOST, ftpPort: FTPS_PUBLIC_PORT, lastProvisioningError: "missing ftp_username or ftp_inbox_path in provisioning result" });
+        return NextResponse.json({ error: text.ftpsProvisioningFailed, details: text.missingFtpRoutingValues }, { status: 500 });
+      }
+      const ftpPassword = generateFtpPassword();
+      try {
+        const provisioned = await provisionFtpsOnHetzner({ technicalName: row.technical_name, ftpUsername: row.ftp_username, ftpPassword, ftpInboxPath: row.ftp_inbox_path });
+        if (!provisioned.encryptedPassword) throw new Error("FTPS credential encryption is not configured on the provisioner");
+        await updateProvisioningStatus({ cameraId: row.camera_id, method: "ftps", provisioningStatus: "ready", ftpHost: FTPS_PUBLIC_HOST, ftpPort: FTPS_PUBLIC_PORT, ftpsPasswordEncrypted: provisioned.encryptedPassword, provisionedAt: new Date().toISOString(), lastProvisioningError: null });
+        return NextResponse.json({ ok: true, camera: { id: row.camera_id, name: body.cameraName, technicalName: row.technical_name, ingestToken: row.ingest_token, routing: { smtpAlias: row.smtp_alias, ftpUsername: row.ftp_username, ftpInboxPath: row.ftp_inbox_path, manualLabel: row.manual_label } }, ftpsProvisioning: { host: FTPS_PUBLIC_HOST, port: FTPS_PUBLIC_PORT, username: row.ftp_username, password: ftpPassword, path: "/", explicitTls: true, passiveMode: true } }, { status: 201 });
+      } catch (e) {
+        const details = e instanceof Error ? e.message : String(e);
+        await updateProvisioningStatus({ cameraId: row.camera_id, method: "ftps", provisioningStatus: "failed", ftpHost: FTPS_PUBLIC_HOST, ftpPort: FTPS_PUBLIC_PORT, lastProvisioningError: details });
+        return NextResponse.json({ error: text.ftpsProvisioningFailed, details, camera: { id: row.camera_id, technicalName: row.technical_name } }, { status: 500 });
       }
     }
 

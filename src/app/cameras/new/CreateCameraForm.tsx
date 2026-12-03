@@ -4,6 +4,7 @@
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { AppLanguage } from "@/lib/i18n";
+import { normalizeCameraImei } from "@/lib/cameraImei.mjs";
 import type {
   SubscriptionActionPolicy,
   SubscriptionStatus,
@@ -63,6 +64,10 @@ type CreateResponse = {
     path: string;
     passiveMode: boolean;
   };
+  ftpsProvisioning?: {
+    host: string; port: number; username: string; password: string;
+    path: string; explicitTls: boolean; passiveMode: boolean;
+  };
 };
 
 type CameraVendorOption = {
@@ -78,6 +83,7 @@ function t(language: AppLanguage) {
       methods: [
         { value: "smtp", label: "SMTP / Email" },
         { value: "ftp", label: "FTP" },
+        { value: "ftps", label: "FTPS (TLS)" },
         { value: "manual", label: "Manual import" },
       ] as const,
       usageTitle: "Camera usage",
@@ -92,6 +98,12 @@ function t(language: AppLanguage) {
       cameraNamePlaceholder: "e.g. Reolink North Edge",
       method: "Method",
       vendor: "Vendor",
+      imei: "IMEI (optional; required for ZEISS SMTP)",
+      imeiHint: "15-digit camera identifier. Required for ZEISS SMTP.",
+      imeiInvalid: "IMEI must contain exactly 15 digits.",
+      ftpsSetup: "FTPS setup", ftpsSetupText: "Use explicit TLS. The password is shown only once.",
+      ftpsServer: "FTPS server", ftpsPort: "FTPS port", ftpsUsername: "FTPS account", ftpsPassword: "FTPS password",
+      ftpsTls: "Encryption", ftpsTlsValue: "Explicit TLS required",
       ground: "Ground",
       locationName: "Location name (optional)",
       locationPlaceholder: "e.g. Forest edge west",
@@ -172,6 +184,7 @@ function t(language: AppLanguage) {
     methods: [
       { value: "smtp", label: "SMTP / E-Mail" },
       { value: "ftp", label: "FTP" },
+      { value: "ftps", label: "FTPS (TLS)" },
       { value: "manual", label: "Manueller Import" },
     ] as const,
     usageTitle: "Kamera-Nutzung",
@@ -186,6 +199,12 @@ function t(language: AppLanguage) {
     cameraNamePlaceholder: "z. B. Reolink Nordkante",
     method: "Methode",
     vendor: "Hersteller",
+    imei: "IMEI (optional; bei ZEISS/SMTP erforderlich)",
+    imeiHint: "15-stellige Gerätekennung. Für ZEISS/SMTP erforderlich.",
+    imeiInvalid: "Die IMEI muss genau 15 Ziffern enthalten.",
+    ftpsSetup: "FTPS-Setup", ftpsSetupText: "Explizites TLS verwenden. Das Passwort wird nur einmal angezeigt.",
+    ftpsServer: "FTPS-Server", ftpsPort: "FTPS-Port", ftpsUsername: "FTPS-Konto", ftpsPassword: "FTPS-Passwort",
+    ftpsTls: "Verschlüsselung", ftpsTlsValue: "Explizites TLS erforderlich",
     ground: "Revier",
     locationName: "Standortname (optional)",
     locationPlaceholder: "z. B. Waldrand West",
@@ -319,6 +338,11 @@ function buildFtpProvisioningCopy(
   ].join("\n");
 }
 
+function buildFtpsProvisioningCopy(values: NonNullable<CreateResponse["ftpsProvisioning"]>, language: AppLanguage) {
+  const text = t(language);
+  return [`${text.ftpsServer}: ${values.host}`, `${text.ftpsPort}: ${values.port}`, `${text.ftpsUsername}: ${values.username}`, `${text.ftpsPassword}: ${values.password}`, `${text.path}: ${values.path}`, `${text.ftpsTls}: ${text.ftpsTlsValue}`].join("\n");
+}
+
 function buildSmtpProvisioningCopy(smtpAlias: string, language: AppLanguage) {
   const text = t(language);
   return [text.smtpSetupLabel, `${text.smtpAlias}: ${smtpAlias}`].join("\n");
@@ -372,9 +396,9 @@ export default function CreateCameraForm({
 
   const [revierId, setRevierId] = useState(defaultRevierId);
   const [cameraName, setCameraName] = useState("");
-  const [method, setMethod] = useState<"smtp" | "ftp" | "manual">("manual");
+  const [method, setMethod] = useState<"smtp" | "ftp" | "ftps" | "manual">("manual");
   const [vendor, setVendor] = useState<string>(vendors[0]?.key ?? "");
-  const [externalKey, setExternalKey] = useState("");
+  const [imei, setImei] = useState("");
   const [locationName, setLocationName] = useState("");
   const [latitude, setLatitude] = useState("");
   const [longitude, setLongitude] = useState("");
@@ -410,7 +434,12 @@ export default function CreateCameraForm({
       return;
     }
 
-    if (isZeissSmtp && !/^\d{15}$/.test(externalKey.trim())) {
+    const normalizedImei = normalizeCameraImei(imei);
+    if (imei.trim() && !normalizedImei) {
+      setError(text.imeiInvalid);
+      return;
+    }
+    if (isZeissSmtp && !normalizedImei) {
       setError(text.invalidZeissImei);
       return;
     }
@@ -455,7 +484,8 @@ export default function CreateCameraForm({
           cameraName,
           method,
           vendor,
-          externalKey: isZeissSmtp ? externalKey.trim() : null,
+          imei: normalizedImei,
+          externalKey: isZeissSmtp ? normalizedImei : null,
           locationName: locationName || null,
           latitude: parsedLatitude,
           longitude: parsedLongitude,
@@ -475,7 +505,7 @@ export default function CreateCameraForm({
       router.refresh();
 
       setCameraName("");
-      setExternalKey("");
+      setImei("");
       setLocationName("");
       setLatitude("");
       setLongitude("");
@@ -504,6 +534,7 @@ export default function CreateCameraForm({
 
   const camera = result?.camera ?? null;
   const ftpProvisioning = result?.ftpProvisioning ?? null;
+  const ftpsProvisioning = result?.ftpsProvisioning ?? null;
   const formDisabled = isDemo || !cameraPolicy.allowed;
   const smtpDisplayAlias = isZeissSmtp ? ZEISS_SHARED_ALIAS : camera?.routing.smtpAlias;
 
@@ -703,7 +734,7 @@ export default function CreateCameraForm({
             <select
               value={method}
               onChange={(e) =>
-                setMethod(e.target.value as "smtp" | "ftp" | "manual")
+                setMethod(e.target.value as "smtp" | "ftp" | "ftps" | "manual")
               }
               className="w-full rounded-[14px] border border-white/10 bg-white/5 px-3 py-2 text-white outline-none disabled:bg-white/5 disabled:text-white/35"
               required
@@ -731,30 +762,26 @@ export default function CreateCameraForm({
             </div>
           </div>
 
-          {isZeissSmtp ? (
-            <div className="md:col-span-2">
-              <label className="mb-1 block text-sm font-medium text-white">
-                {text.zeissImei} *
-              </label>
-              <input
-                type="text"
-                inputMode="numeric"
-                autoComplete="off"
-                value={externalKey}
-                onChange={(e) =>
-                  setExternalKey(e.target.value.replace(/\D/g, "").slice(0, 15))
-                }
-                className="w-full rounded-[14px] border border-white/10 bg-white/5 px-3 py-2 text-white outline-none placeholder:text-white/35 disabled:bg-white/5 disabled:text-white/35"
-                placeholder={text.zeissImeiPlaceholder}
-                pattern="[0-9]{15}"
-                maxLength={15}
-                required
-                disabled={formDisabled}
-                title={isDemo ? text.demoReadOnly : text.zeissImeiHint}
-              />
-              <p className="mt-1 text-xs text-white/55">{text.zeissImeiHint}</p>
-            </div>
-          ) : null}
+          <div className="md:col-span-2">
+            <label className="mb-1 block text-sm font-medium text-white">
+              {text.imei}{isZeissSmtp ? " *" : ""}
+            </label>
+            <input
+              type="text"
+              inputMode="numeric"
+              autoComplete="off"
+              value={imei}
+              onChange={(e) => setImei(e.target.value.replace(/\D/g, "").slice(0, 15))}
+              className="w-full rounded-[14px] border border-white/10 bg-white/5 px-3 py-2 text-white outline-none placeholder:text-white/35 disabled:bg-white/5 disabled:text-white/35"
+              placeholder={text.zeissImeiPlaceholder}
+              pattern="[0-9]{15}"
+              maxLength={15}
+              required={isZeissSmtp}
+              disabled={formDisabled}
+              title={isDemo ? text.demoReadOnly : text.imeiHint}
+            />
+            <p className="mt-1 text-xs text-white/55">{text.imeiHint}</p>
+          </div>
 
           <div className="md:col-span-2">
             <label className="mb-1 block text-sm font-medium text-white">
@@ -944,6 +971,23 @@ export default function CreateCameraForm({
                   </span>{" "}
                   {text.ftpModeValue}
                 </div>
+              </div>
+            </div>
+          ) : null}
+
+          {ftpsProvisioning ? (
+            <div className="space-y-4 rounded-[24px] border border-white/10 bg-white/5 p-5">
+              <div className="flex items-start justify-between gap-3">
+                <div><h3 className="text-base font-semibold text-white">{text.ftpsSetup}</h3><p className="mt-1 text-sm text-white/68">{text.ftpsSetupText}</p></div>
+                <button type="button" onClick={() => handleCopy(text.ftpsSetup, buildFtpsProvisioningCopy(ftpsProvisioning, language))} className="rounded-[10px] border border-white/10 bg-white/5 px-3 py-2 text-xs text-white/78">{text.copyBlock}</button>
+              </div>
+              <div className="grid gap-2 text-sm text-white/78">
+                <div><span className="font-medium text-white">{text.ftpsServer}:</span> {ftpsProvisioning.host}</div>
+                <div><span className="font-medium text-white">{text.ftpsPort}:</span> {ftpsProvisioning.port}</div>
+                <div><span className="font-medium text-white">{text.ftpsUsername}:</span> {ftpsProvisioning.username}</div>
+                <div><span className="font-medium text-white">{text.ftpsPassword}:</span> {ftpsProvisioning.password}</div>
+                <div><span className="font-medium text-white">{text.path}:</span> {ftpsProvisioning.path}</div>
+                <div><span className="font-medium text-white">{text.ftpsTls}:</span> {text.ftpsTlsValue}</div>
               </div>
             </div>
           ) : null}

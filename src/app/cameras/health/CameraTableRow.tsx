@@ -28,6 +28,7 @@ type CameraHealthListRow = {
   config_is_active: boolean | null;
   config_smtp_alias: string | null;
   config_ftp_username: string | null;
+  config_imei: string | null;
   config_ftp_password: string | null;
   config_ftp_inbox_path: string | null;
   config_manual_label: string | null;
@@ -51,6 +52,7 @@ function t(language: AppLanguage) {
       offline: "Offline",
       unknown: "Unknown",
       manual: "Manual",
+      ftps: "FTPS",
       configTitle: "Camera config",
       locationTitle: "Camera location",
       locationName: "Location name",
@@ -65,6 +67,10 @@ function t(language: AppLanguage) {
       ftpHost: "FTP host",
       ftpPort: "FTP port",
       ftpUsername: "FTP username",
+      imei: "IMEI",
+      ftpsUsername: "FTPS account",
+      ftpsHost: "FTPS server",
+      ftpsPort: "FTPS port",
       ftpPassword: "FTP password",
       ftpInboxPath: "FTP inbox path",
       ftpInboxPathValue: "Empty or /",
@@ -83,6 +89,7 @@ function t(language: AppLanguage) {
     offline: "Offline",
     unknown: "Unbekannt",
     manual: "Manuell",
+    ftps: "FTPS",
     configTitle: "Kamera-Config",
     locationTitle: "Kamera-Ort",
     locationName: "Standortname",
@@ -97,6 +104,10 @@ function t(language: AppLanguage) {
     ftpHost: "FTP-Host",
     ftpPort: "FTP-Port",
     ftpUsername: "FTP-Username",
+    imei: "IMEI",
+    ftpsUsername: "FTPS-Konto",
+    ftpsHost: "FTPS-Server",
+    ftpsPort: "FTPS-Port",
     ftpPassword: "FTP-Passwort",
     ftpInboxPath: "FTP-Inbox-Pfad",
     ftpInboxPathValue: "Leer bzw. /",
@@ -115,6 +126,7 @@ function formatMethod(value: string | null, language: AppLanguage) {
   if (!value) return "—";
   if (value === "smtp") return "SMTP";
   if (value === "ftp") return "FTP";
+  if (value === "ftps") return "FTPS";
   if (value === "manual") return text.manual;
   return value;
 }
@@ -390,6 +402,7 @@ export default function CameraTableRow({
                   value={row.config_provisioning_status}
                 />
                 <ConfigValue label={text.vendor} value={row.config_vendor} />
+                {row.config_imei ? <ConfigValue label={text.imei} value={row.config_imei} /> : null}
 
                 {row.config_smtp_alias ? (
                   <ConfigValue
@@ -400,21 +413,21 @@ export default function CameraTableRow({
 
                 {row.config_ftp_host ? (
                   <ConfigValue
-                    label={text.ftpHost}
+                    label={effectiveMethod === "ftps" ? text.ftpsHost : text.ftpHost}
                     value={row.config_ftp_host}
                   />
                 ) : null}
 
                 {row.config_ftp_port ? (
                   <ConfigValue
-                    label={text.ftpPort}
+                    label={effectiveMethod === "ftps" ? text.ftpsPort : text.ftpPort}
                     value={row.config_ftp_port}
                   />
                 ) : null}
 
                 {row.config_ftp_username ? (
                   <ConfigValue
-                    label={text.ftpUsername}
+                    label={effectiveMethod === "ftps" ? text.ftpsUsername : text.ftpUsername}
                     value={row.config_ftp_username}
                   />
                 ) : null}
@@ -426,14 +439,14 @@ export default function CameraTableRow({
                   />
                 ) : null}
 
-                {effectiveMethod === "ftp" ? (
+                {effectiveMethod === "ftp" || effectiveMethod === "ftps" ? (
                   <ConfigValue
                     label={text.ftpInboxPath}
                     value={text.ftpInboxPathValue}
                   />
                 ) : null}
 
-                {effectiveMethod === "ftp" ? (
+                {effectiveMethod === "ftp" || effectiveMethod === "ftps" ? (
                   <ConfigValue
                     label={text.ftpMode}
                     value={text.ftpModeValue}
