@@ -13,7 +13,7 @@
 1. Confirm `cams.venaris.io` resolves to the current Hetzner server and that its certificate is valid for this exact host name. If the certificate lives elsewhere, set `FTPS_TLS_CERT_FILE` and `FTPS_TLS_KEY_FILE` before running the installer.
 2. Deploy the updated `ftp-provisioner.mjs`, `ftps-credentials.mjs`, and `ftpdir-bridge.mjs` to `/opt/venaris-worker`.
 3. As root, run `infrastructure/hetzner-worker/ftps/setup-vsftpd-ftps.sh`. It preserves a timestamped backup of `/etc/vsftpd.conf`, configures explicit TLS without forcing it for existing FTP users, creates the provisioner encryption key if missing, and installs the Let's Encrypt renewal hook.
-4. Open firewall TCP 21 and the existing passive range 40000-40100. No additional listener or passive range is needed.
+4. Open firewall TCP 21 and the existing passive range 40000–40100. No additional listener or passive range is needed.
 5. Restart `venaris-ftp-provisioner` after deploying the code so it can process the FTPS action. The existing FTP directory bridge service continues to run and will now poll both `ftp` and `ftps` rows.
 6. Configure the application server variables `FTPS_PUBLIC_HOST=cams.venaris.io` and `FTPS_PUBLIC_PORT=21`, then deploy the updated application.
 
@@ -28,4 +28,3 @@ The installer checks for an existing readable certificate and private key and fa
 5. Repeat one upload to verify the existing SHA-256 deduplication behavior and check `journalctl -u venaris-ftpdir-bridge` plus `journalctl -u venaris-ftp-provisioner` for errors.
 
 The final device check requires the Willfine camera and a deployed server with a certificate for the configured FTPS host. The local automated tests cover IMEI validation and authenticated password encryption; they cannot emulate the camera's FTPS client or the Hetzner network boundary.
-

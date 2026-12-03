@@ -123,4 +123,3 @@ begin
   return next;
 end;
 $$;
-

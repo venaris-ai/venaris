@@ -16,4 +16,3 @@ test("treats a missing IMEI as optional", () => {
   assert.equal(normalizeCameraImei(null), null);
   assert.equal(normalizeCameraImei(""), null);
 });
-

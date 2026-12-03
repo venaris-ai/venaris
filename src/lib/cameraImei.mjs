@@ -3,4 +3,3 @@ export function normalizeCameraImei(value) {
   const normalized = String(value).trim();
   return /^\d{15}$/.test(normalized) ? normalized : null;
 }
-

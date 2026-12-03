@@ -94,7 +94,7 @@ function t(language: AppLanguage) {
     locationTitle: "Kamera-Ort",
     locationName: "Standortname",
     latitude: "Breitengrad",
-    longitude: "L�ngengrad",
+    longitude: "Längengrad",
     direction: "Richtung",
     technicalName: "Technical Name",
     method: "Methode",
@@ -123,7 +123,7 @@ function t(language: AppLanguage) {
 function formatMethod(value: string | null, language: AppLanguage) {
   const text = t(language);
 
-  if (!value) return "-";
+  if (!value) return "—";
   if (value === "smtp") return "SMTP";
   if (value === "ftp") return "FTP";
   if (value === "ftps") return "FTPS";
@@ -132,7 +132,7 @@ function formatMethod(value: string | null, language: AppLanguage) {
 }
 
 function formatAgo(value: string | null, language: AppLanguage) {
-  if (!value) return "-";
+  if (!value) return "—";
 
   const ts = new Date(value).getTime();
   const diffMs = Date.now() - ts;
@@ -173,13 +173,13 @@ function formatDateTime(value: string | null, language: AppLanguage) {
 }
 
 function formatCoordinate(value: number | null) {
-  if (value === null) return "-";
+  if (value === null) return "—";
   return value.toString();
 }
 
 function formatDirection(value: number | null) {
-  if (value === null) return "-";
-  return value + "�";
+  if (value === null) return "—";
+  return value + "°";
 }
 
 function HealthBadge({
@@ -253,7 +253,7 @@ function ConfigValue({
       <dt className="text-[11px] font-medium tracking-wide text-white/45 uppercase">
         {label}
       </dt>
-      <dd className="text-sm text-white/82 break-words">{value ?? "-"}</dd>
+      <dd className="text-sm text-white/82 break-words">{value ?? "—"}</dd>
     </div>
   );
 }
@@ -293,7 +293,7 @@ export default function CameraTableRow({
         </td>
 
         <td className="px-6 py-4 text-white/68 whitespace-nowrap">
-          {row.location_name ?? "-"}
+          {row.location_name ?? "—"}
         </td>
 
         <td className="px-6 py-4 text-white/68 whitespace-nowrap">
@@ -531,4 +531,3 @@ export default function CameraTableRow({
     </>
   );
 }
-

@@ -101,7 +101,7 @@ async function ensureUserInGroup(username, group) {
 }
 
 async function setPassword(username, password) {
-  // sichere �bergabe �ber stdin
+  // sichere Übergabe über stdin
   await new Promise((resolve, reject) => {
     const child = execFile("chpasswd", [], (error, stdout, stderr) => {
       if (error) {
@@ -256,7 +256,7 @@ async function disableFtpCamera(body) {
     };
   }
 
-  // Passwort sperren, User bleibt f�r Forensik / sp�tere Reaktivierung erhalten
+  // Passwort sperren, User bleibt für Forensik / spätere Reaktivierung erhalten
   await run("passwd", ["-l", ftpUsername]);
 
   return {
@@ -281,7 +281,7 @@ async function deprovisionFtpCamera(body) {
       // ignore
     }
 
-    // User l�schen, Home entfernen
+    // User löschen, Home entfernen
     await run("userdel", ["-r", ftpUsername]).catch(async () => {
       // falls userdel -r wegen Details scheitert: ohne -r probieren
       await run("userdel", [ftpUsername]);
@@ -374,4 +374,3 @@ server.listen(PORT, HOST, () => {
     `Venaris FTP/FTPS Provisioner listening on http://${HOST}:${PORT} root=${FTP_ROOT} group=${FTP_GROUP}`
   );
 });
-

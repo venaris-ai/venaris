@@ -15,4 +15,3 @@ export function encryptFtpsPassword(password, keyHex) {
   const ciphertext = Buffer.concat([cipher.update(String(password), "utf8"), cipher.final()]);
   return `v1:${iv.toString("hex")}:${cipher.getAuthTag().toString("hex")}:${ciphertext.toString("hex")}`;
 }
-

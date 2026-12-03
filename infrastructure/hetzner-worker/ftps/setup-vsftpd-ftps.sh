@@ -52,4 +52,3 @@ systemctl is-active --quiet vsftpd
 install -d -o root -g root -m 0755 /etc/letsencrypt/renewal-hooks/deploy
 install -o root -g root -m 0750 "$(dirname "$0")/cert-renewal-hook.sh" /etc/letsencrypt/renewal-hooks/deploy/venaris-ftps-reload
 echo "FTPS enabled on the existing FTP listener. Previous config: $backup"
-

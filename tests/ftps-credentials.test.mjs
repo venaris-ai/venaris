@@ -21,4 +21,3 @@ test("uses a fresh nonce and rejects malformed encryption keys", () => {
   assert.notEqual(encryptFtpsPassword("same", testKey), encryptFtpsPassword("same", testKey));
   assert.throws(() => encryptionKeyFromHex("short"), /64 hexadecimal/);
 });
-
