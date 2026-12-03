@@ -51,7 +51,7 @@ const EXIF_MAX_PAST_YEARS = Number(process.env.EXIF_MAX_PAST_YEARS || 5);
 const DEFAULT_TIME_ZONE = process.env.DEFAULT_TIME_ZONE || "Europe/Berlin";
 
 const EXIF_ONLY_FOR_IMPORT_METHODS = new Set(
-  (process.env.EXIF_ONLY_FOR_IMPORT_METHODS || "ftp,manual,smtp,token-ingest")
+  `${process.env.EXIF_ONLY_FOR_IMPORT_METHODS || "ftp,manual,smtp,token-ingest"},ftps`
     .split(",")
     .map((s) => s.trim())
     .filter(Boolean)
@@ -1159,3 +1159,4 @@ main().catch((e) => {
   console.error(`[${WORKER_ID}] fatal`, e);
   process.exit(1);
 });
+

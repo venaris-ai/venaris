@@ -37,6 +37,7 @@ type CameraIngestConfigRow = {
   is_active: boolean | null;
   smtp_alias: string | null;
   ftp_username: string | null;
+  imei: string | null;
   ftp_password: string | null;
   ftp_inbox_path: string | null;
   manual_label: string | null;
@@ -97,6 +98,7 @@ type CameraHealthListRow = {
   config_is_active: boolean | null;
   config_smtp_alias: string | null;
   config_ftp_username: string | null;
+  config_imei: string | null;
   config_ftp_password: string | null;
   config_ftp_inbox_path: string | null;
   config_manual_label: string | null;
@@ -212,23 +214,23 @@ function t(language: AppLanguage) {
     eyebrow: "Kamerastatus",
     title: "Kamerastatus",
     intro:
-      "Überwache hier die Kameras der aktiven Organisation im aktuellen Revier-Scope.",
+      "�berwache hier die Kameras der aktiven Organisation im aktuellen Revier-Scope.",
     activeOrganizationNotFound: "Aktive Organisation nicht gefunden.",
     loadGroundsFailed: "Fehler beim Laden der Reviere:",
     loadCamerasFailed: "Fehler beim Laden der Kameras:",
     loadHealthFailed: "Fehler beim Laden des Kamerastatus:",
     noActiveGrounds:
-      "Für die aktive Organisation sind derzeit keine aktiven Reviere vorhanden.",
-    demoReadOnly: "Demo-Modus: Änderungen sind deaktiviert.",
+      "F�r die aktive Organisation sind derzeit keine aktiven Reviere vorhanden.",
+    demoReadOnly: "Demo-Modus: �nderungen sind deaktiviert.",
     statusSaved: "Kamera wurde gespeichert.",
     cameraRemoved: "Kamera wurde dauerhaft entfernt.",
     cameraListTitle: "Kameraliste",
     cameraListText:
-      "Sichtbare Kameras der aktiven Organisation im gültigen Revier-Scope.",
-    addCamera: "Kamera hinzufügen",
+      "Sichtbare Kameras der aktiven Organisation im g�ltigen Revier-Scope.",
+    addCamera: "Kamera hinzuf�gen",
     noCamerasInScopeTitle: "Keine Kameras im aktuellen Scope",
     noCamerasInScopeText:
-      "Für den aktuellen Revier-Scope sind keine Kameras vorhanden.",
+      "F�r den aktuellen Revier-Scope sind keine Kameras vorhanden.",
     online: "Online",
     stale: "Veraltet",
     offline: "Offline",
@@ -236,7 +238,7 @@ function t(language: AppLanguage) {
     onlineText:
       "Kameras mit aktuellem Lebenszeichen innerhalb des Online-Fensters.",
     staleText:
-      "Kameras mit verspätetem, aber noch nicht kritischem Status.",
+      "Kameras mit versp�tetem, aber noch nicht kritischem Status.",
     offlineText:
       "Kameras ohne Lebenszeichen jenseits des Offline-Fensters.",
     unknownText:
@@ -263,15 +265,15 @@ function t(language: AppLanguage) {
     manual: "Manuell",
     allMethods: "Alle Methoden",
     targetCameraMissing: "Fehlende Ziel-Kamera.",
-    invalidTargetStatus: "Ungültiger Ziel-Status.",
+    invalidTargetStatus: "Ung�ltiger Ziel-Status.",
     targetCameraNotFound: "Ziel-Kamera nicht gefunden.",
-    actorNotAllowed: "Nur Owner oder Admin dürfen Kameras verwalten.",
+    actorNotAllowed: "Nur Owner oder Admin d�rfen Kameras verwalten.",
     activeOrganizationRequired: "Aktiver Organisationskontext erforderlich",
     activeOrganizationMissing: "Aktive Organisation nicht gefunden",
     loadTargetCameraFailed: "Fehler beim Laden der Ziel-Kamera:",
     saveCameraStatusFailed: "Fehler beim Speichern des Kamera-Status:",
     removeCameraFailed: "Fehler beim Entfernen der Kamera:",
-    noSubscriptionFound: "Kein Abo für die aktive Organisation gefunden",
+    noSubscriptionFound: "Kein Abo f�r die aktive Organisation gefunden",
     loadSubscriptionPolicyFailed: "Fehler beim Laden der Abo-Kameraregeln:",
     loadActiveCameraUsageFailed:
       "Fehler beim Laden der aktiven Kamera-Nutzung:",
@@ -305,9 +307,9 @@ function formatRuleDuration(minutes: number, language: AppLanguage) {
 function extractRevierName(
   value: { name: string } | { name: string }[] | null
 ): string {
-  if (!value) return "—";
-  if (Array.isArray(value)) return value[0]?.name ?? "—";
-  return value.name ?? "—";
+  if (!value) return "-";
+  if (Array.isArray(value)) return value[0]?.name ?? "-";
+  return value.name ?? "-";
 }
 
 function firstConfig(
@@ -763,6 +765,7 @@ export default async function CamerasHealthPage(props: {
         is_active,
         smtp_alias,
         ftp_username,
+        imei,
         ftp_password,
         ftp_inbox_path,
         manual_label,
@@ -853,6 +856,7 @@ export default async function CamerasHealthPage(props: {
       config_is_active: config?.is_active ?? null,
       config_smtp_alias: config?.smtp_alias ?? null,
       config_ftp_username: config?.ftp_username ?? null,
+      config_imei: config?.imei ?? null,
       config_ftp_password: config?.ftp_password ?? null,
       config_ftp_inbox_path: config?.ftp_inbox_path ?? null,
       config_manual_label: config?.manual_label ?? null,
@@ -926,7 +930,7 @@ export default async function CamerasHealthPage(props: {
             (rule) =>
               `${rule.methodLabel}: ${text.staleFrom} ${formatRuleDuration(rule.staleAfterMinutes, language)}, ${text.offlineFrom} ${formatRuleDuration(rule.offlineAfterMinutes, language)}`
           )
-          .join(" · ")
+          .join(" � ")
       : null;
 
   return (
@@ -1055,3 +1059,4 @@ export default async function CamerasHealthPage(props: {
     </main>
   );
 }
+

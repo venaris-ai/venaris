@@ -113,7 +113,7 @@ async function loadReadyFtpConfigs() {
         "last_provisioning_error",
       ].join(", ")
     )
-    .eq("method", "ftp")
+    .in("method", ["ftp", "ftps"])
     .eq("is_active", true)
     .eq("provisioning_status", "ready")
     .not("ftp_username", "is", null)
@@ -143,6 +143,7 @@ async function ingestFile({ config, filePath, sha256 }) {
       "metadata",
       JSON.stringify({
         source: "ftp",
+        transport: config.method,
         vendor: config.vendor,
         camera_id: config.camera_id,
         ftp_username: config.ftp_username,
@@ -377,7 +378,7 @@ async function main() {
   let loopCount = 0;
 
   console.log(
-    `Venaris FTPDIR Bridge started. poll=${POLL_SECONDS}s ingest=${ingestUrlForLog}`
+    `Venaris FTP/FTPS directory bridge started. poll=${POLL_SECONDS}s ingest=${ingestUrlForLog}`
   );
 
   while (true) {
@@ -400,3 +401,4 @@ main().catch((e) => {
   console.error("FATAL", e);
   process.exit(1);
 });
+

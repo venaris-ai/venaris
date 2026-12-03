@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
+import { encryptFtpsPassword } from "./ftps-credentials.mjs";
 
 const execFileAsync = promisify(execFile);
 
@@ -19,6 +20,8 @@ const HOST = process.env.FTP_PROVISIONER_HOST || "0.0.0.0";
 const AUTH_TOKEN = env("FTP_PROVISIONER_TOKEN");
 const FTP_GROUP = process.env.FTP_GROUP || "ftp-ingest";
 const FTP_ROOT = process.env.FTP_ROOT || "/data/ftp-ingest";
+const FTPS_USER_CONFIG_DIR = process.env.FTPS_USER_CONFIG_DIR || "/etc/vsftpd_user_conf";
+const VSFTPD_CONF_FILE = process.env.VSFTPD_CONF_FILE || "/etc/vsftpd.conf";
 
 function sendJson(res, status, payload) {
   res.writeHead(status, { "content-type": "application/json; charset=utf-8" });
@@ -98,7 +101,7 @@ async function ensureUserInGroup(username, group) {
 }
 
 async function setPassword(username, password) {
-  // sichere Übergabe über stdin
+  // sichere �bergabe �ber stdin
   await new Promise((resolve, reject) => {
     const child = execFile("chpasswd", [], (error, stdout, stderr) => {
       if (error) {
@@ -139,6 +142,26 @@ async function ensureDirs(username) {
   };
 }
 
+async function ensureFtpsTlsOnlyUser(username) {
+  await fs.promises.mkdir(FTPS_USER_CONFIG_DIR, { recursive: true, mode: 0o750 });
+  const file = path.join(FTPS_USER_CONFIG_DIR, username);
+  await fs.promises.writeFile(file, "force_local_logins_ssl=YES\nforce_local_data_ssl=YES\n", { mode: 0o600 });
+  await fs.promises.chmod(file, 0o600);
+}
+
+function assertFtpsRuntimeReady() {
+  const config = fs.readFileSync(VSFTPD_CONF_FILE, "utf8");
+  const value = (name) => config.match(new RegExp(`^${name}=(.+)$`, "m"))?.[1]?.trim();
+  const cert = value("rsa_cert_file");
+  const key = value("rsa_private_key_file");
+  if (value("ssl_enable")?.toUpperCase() !== "YES" || !cert || !key || value("user_config_dir") !== FTPS_USER_CONFIG_DIR) {
+    throw new Error("FTPS is not enabled in the vsftpd configuration");
+  }
+  if (!fs.existsSync(cert) || !fs.existsSync(key)) {
+    throw new Error("FTPS TLS certificate or private key is missing");
+  }
+}
+
 async function provisionFtpCamera(body) {
   const technicalName = normalizeTechnicalName(body.technicalName);
   const ftpUsername = normalizeTechnicalName(body.ftpUsername);
@@ -167,6 +190,34 @@ async function provisionFtpCamera(body) {
     technicalName,
     ftpUsername,
     ftpInboxPath: dirs.inboxDir,
+  };
+}
+
+async function provisionFtpsCamera(body) {
+  assertFtpsRuntimeReady();
+  const technicalName = normalizeTechnicalName(body.technicalName);
+  const ftpUsername = normalizeTechnicalName(body.ftpUsername);
+  const ftpPassword = String(body.ftpPassword || "").trim();
+  const ftpInboxPath = String(body.ftpInboxPath || "").trim();
+  if (!ftpPassword) throw new Error("ftpPassword required");
+  if (technicalName !== ftpUsername) throw new Error("technicalName and ftpUsername must match");
+  ensureExpectedInboxPath(ftpUsername, ftpInboxPath);
+
+  await ensureGroup(FTP_GROUP);
+  await ensureUser(ftpUsername);
+  await ensureUserInGroup(ftpUsername, FTP_GROUP);
+  await setPassword(ftpUsername, ftpPassword);
+  const dirs = await ensureDirs(ftpUsername);
+  await ensureFtpsTlsOnlyUser(ftpUsername);
+
+  return {
+    ok: true,
+    action: "provision_ftps_camera",
+    technicalName,
+    ftpUsername,
+    ftpInboxPath: dirs.inboxDir,
+    encryptedPassword: encryptFtpsPassword(ftpPassword, env("FTPS_CREDENTIAL_ENCRYPTION_KEY")),
+    tlsOnly: true,
   };
 }
 
@@ -205,7 +256,7 @@ async function disableFtpCamera(body) {
     };
   }
 
-  // Passwort sperren, User bleibt für Forensik / spätere Reaktivierung erhalten
+  // Passwort sperren, User bleibt f�r Forensik / sp�tere Reaktivierung erhalten
   await run("passwd", ["-l", ftpUsername]);
 
   return {
@@ -230,7 +281,7 @@ async function deprovisionFtpCamera(body) {
       // ignore
     }
 
-    // User löschen, Home entfernen
+    // User l�schen, Home entfernen
     await run("userdel", ["-r", ftpUsername]).catch(async () => {
       // falls userdel -r wegen Details scheitert: ohne -r probieren
       await run("userdel", [ftpUsername]);
@@ -240,6 +291,7 @@ async function deprovisionFtpCamera(body) {
   if (purgeFiles && fs.existsSync(baseDir)) {
     fs.rmSync(baseDir, { recursive: true, force: true });
   }
+  fs.rmSync(path.join(FTPS_USER_CONFIG_DIR, ftpUsername), { force: true });
 
   return {
     ok: true,
@@ -255,6 +307,8 @@ async function routeAction(body) {
   switch (action) {
     case "provision_ftp_camera":
       return provisionFtpCamera(body);
+    case "provision_ftps_camera":
+      return provisionFtpsCamera(body);
     case "reset_ftp_password":
       return resetFtpPassword(body);
     case "disable_ftp_camera":
@@ -317,6 +371,7 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, HOST, () => {
   console.log(
-    `Venaris FTP Provisioner listening on http://${HOST}:${PORT} root=${FTP_ROOT} group=${FTP_GROUP}`
+    `Venaris FTP/FTPS Provisioner listening on http://${HOST}:${PORT} root=${FTP_ROOT} group=${FTP_GROUP}`
   );
 });
+
