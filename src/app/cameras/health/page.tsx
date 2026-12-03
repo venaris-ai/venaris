@@ -1,2 +1,1061 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×]xå:-jZ.¶›­–)Þ³Ròò7&2öö6ÖW&2ö†VÇF‚÷vRçG7‚3`¦–×÷'BÆ–æ²g&öÒ&æW‡BöÆ–æ²#°¦–×÷'B²&VF—&V7BÒg&öÒ&æW‡Böæf–vF–öâ#°¦–×÷'B²&WfÆ–FFUF‚Òg&öÒ&æW‡Bö66†R#°¦–×÷'B²6öö¶–W2Òg&öÒ&æW‡Bö†VFW'2#°¦–×÷'B²&VF—&V7D–dFVÖõw&—FRÒg&öÒ$öÆ–"öWF‚#°¦–×÷'B²&WV—&UF„66W72Òg&öÒ$öÆ–"öWF‡¢#°¦–×÷'B²7W&6U6W'fW"Òg&öÒ$öÆ–"÷7W&6U6W'fW"#°¦–×÷'B²6ä7&VFT6ÖW&Òg&öÒ$öÆ–"ö&–ÆÆ–ær÷7V'67&—F–öåöÆ–7’#°¦–×÷'B°¢&W6öÇfU&Wf–W%66÷RÀ¢G—R&Wf–W$÷F–öâÀ§Òg&öÒ$öÆ–"ö–çFVÆÆ–vVæ6R÷&Wf–W%66÷R#°¦–×÷'B°¢Äô4ÄUô4ôô´”RÀ¢&W6öÇfTÆæwVvRÀ¢G—RÆæwVvRÀ§Òg&öÒ$öÆ–"ö“†â#°¦–×÷'B6ÖW&F&ÆU&÷rg&öÒ"âô6ÖW&F&ÆU&÷r#°¦–×÷'B6ÖW&†VÇF„Ög&öÒ"âô6ÖW&†VÇF„Ö#°¦–×÷'BG—R²&÷VæF'”vVô§6öâÂ6ÖW&Öö&¦V7D—FVÒÒg&öÒ"ââô6ÖW&Ö#° §G—R6V&6…&×2Ò°¢&Wf–W#ó¢7G&–æs°¢6†ævVCó¢7G&–æs°¢&VÖ÷fVCó¢7G&–æs°¢FVÖõ÷&VEööæÇ“ó¢7G&–æs°§Ó° §G—R&Wf–W%&÷rÒ°¢–C¢7G&–æs°¢æÖS¢7G&–æs°§Ó° §G—R6ÖW&–ævW7D6öæf–u&÷rÒ°¢ÖWF†öC¢7G&–ærÂçVÆÃ°¢—5ö7F—fS¢&ööÆVâÂçVÆÃ°¢6×GöÆ–3¢7G&–ærÂçVÆÃ°¢gG÷W6W&æÖS¢7G&–ærÂçVÆÃ°¢–ÖV“¢7G&–ærÂçVÆÃ°¢gG÷77v÷&C¢7G&–ærÂçVÆÃ°¢gGö–æ&÷…÷Fƒ¢7G&–ærÂçVÆÃ°¢ÖçVÅöÆ&VÃ¢7G&–ærÂçVÆÃ°¢æ÷FW3¢7G&–ærÂçVÆÃ°¢–ævW7E÷Fö¶Vã¢7G&–ærÂçVÆÃ°¢fVæF÷#¢7G&–ærÂçVÆÃ°¢W‡FW&æÅö¶W“¢7G&–ærÂçVÆÃ°¢&÷f—6–öæ–æu÷7FGW3¢7G&–ærÂçVÆÃ°¢gGö†÷7C¢7G&–ærÂçVÆÃ°¢gG÷÷'C¢çVÖ&W"ÂçVÆÃ°¢&÷f—6–öæVEöC¢7G&–ærÂçVÆÃ°¢FW&÷f—6–öæVEöC¢7G&–ærÂçVÆÃ°¢Æ7E÷&÷f—6–öæ–æuöW'&÷#¢7G&–ærÂçVÆÃ°§Ó° §G—R6ÖW&&6U&÷rÒ°¢–C¢7G&–æs°¢æÖS¢7G&–æs°¢&Wf–W%ö–C¢7G&–æs°¢–×÷'EöÖWF†öC¢7G&–ærÂçVÆÃ°¢FV6†æ–6ÅöæÖS¢7G&–ærÂçVÆÃ°¢—5ö7F—fS¢&ööÆVã°¢Æö6F–öåöæÖS¢7G&–ærÂçVÆÃ°¢ÆF—GVFS¢çVÖ&W"ÂçVÆÃ°¢Æöæv—GVFS¢çVÖ&W"ÂçVÆÃ°¢F—&V7F–öåöFVs¢çVÖ&W"ÂçVÆÃ°¢æ÷FW3¢7G&–ærÂçVÆÃ°¢&Wf–W'3¢²æÖS¢7G&–ærÒÂ²æÖS¢7G&–ærÕµÒÂçVÆÃ°¢6ÖW&ö–ævW7Eö6öæf–w3¢6ÖW&–ævW7D6öæf–u&÷uµÒÂçVÆÃ°§Ó° §G—R6ÖW&†VÇF…&÷rÒ°¢–C¢7G&–æs°¢Æ7E÷6VVåöC¢7G&–ærÂçVÆÃ°¢7FÆUögFW%öÖ–çWFW3¢çVÖ&W#°¢öffÆ–æUögFW%öÖ–çWFW3¢çVÖ&W#°¢†VÇF…÷7FGW3¢&öæÆ–æR"Â'7FÆR"Â&öffÆ–æR"Â'Væ¶æ÷vâ"Â7G&–æs°§Ó° §G—R6ÖW&†VÇF„Æ—7E&÷rÒ°¢–C¢7G&–æs°¢æÖS¢7G&–æs°¢&Wf–W%ö–C¢7G&–æs°¢&Wf–W%öæÖS¢7G&–æs°¢–×÷'EöÖWF†öC¢7G&–ærÂçVÆÃ°¢FV6†æ–6ÅöæÖS¢7G&–ærÂçVÆÃ°¢—5ö7F—fS¢&ööÆVã°¢Æö6F–öåöæÖS¢7G&–ærÂçVÆÃ°¢ÆF—GVFS¢çVÖ&W"ÂçVÆÃ°¢Æöæv—GVFS¢çVÖ&W"ÂçVÆÃ°¢F—&V7F–öåöFVs¢çVÖ&W"ÂçVÆÃ°¢æ÷FW3¢7G&–ærÂçVÆÃ°¢Æ7E÷6VVåöC¢7G&–ærÂçVÆÃ°¢7FÆUögFW%öÖ–çWFW3¢çVÖ&W#°¢öffÆ–æUögFW%öÖ–çWFW3¢çVÖ&W#°¢†VÇF…÷7FGW3¢&öæÆ–æR"Â'7FÆR"Â&öffÆ–æR"Â'Væ¶æ÷vâ"Â7G&–æs°¢6öæf–uöÖWF†öC¢7G&–ærÂçVÆÃ°¢6öæf–uö—5ö7F—fS¢&ööÆVâÂçVÆÃ°¢6öæf–u÷6×GöÆ–3¢7G&–ærÂçVÆÃ°¢6öæf–uögG÷W6W&æÖS¢7G&–ærÂçVÆÃ°¢6öæf–uö–ÖV“¢7G&–ærÂçVÆÃ°¢6öæf–uögG÷77v÷&C¢7G&–ærÂçVÆÃ°¢6öæf–uögGö–æ&÷…÷Fƒ¢7G&–ærÂçVÆÃ°¢6öæf–uöÖçVÅöÆ&VÃ¢7G&–ærÂçVÆÃ°¢6öæf–uöæ÷FW3¢7G&–ærÂçVÆÃ°¢6öæf–uö–ævW7E÷Fö¶Vã¢7G&–ærÂçVÆÃ°¢6öæf–u÷fVæF÷#¢7G&–ærÂçVÆÃ°¢6öæf–uöW‡FW&æÅö¶W“¢7G&–ærÂçVÆÃ°¢6öæf–u÷&÷f—6–öæ–æu÷7FGW3¢7G&–ærÂçVÆÃ°¢6öæf–uögGö†÷7C¢7G&–ærÂçVÆÃ°¢6öæf–uögG÷÷'C¢çVÖ&W"ÂçVÆÃ°¢6öæf–u÷&÷f—6–öæVEöC¢7G&–ærÂçVÆÃ°¢6öæf–uöFW&÷f—6–öæVEöC¢7G&–ærÂçVÆÃ°¢6öæf–uöÆ7E÷&÷f—6–öæ–æuöW'&÷#¢7G&–ærÂçVÆÃ°§Ó° §G—R†VÇF…'VÆU&÷rÒ°¢ÖWF†öD¶W“¢7G&–æs°¢ÖWF†öDÆ&VÃ¢7G&–æs°¢7FÆTgFW$Ö–çWFW3¢çVÖ&W#°¢öffÆ–æTgFW$Ö–çWFW3¢çVÖ&W#°§Ó° §G—R&Wf–W$&÷VæF'•&÷rÒ°¢vVöÖWG'“¢Væ¶æ÷vã°§Ó° §G—R&Wf–W$Öö&¦V7E&÷rÒ6ÖW&Öö&¦V7D—FVÒb°¢&Wf–W%ö–C¢7G&–æs°§Ó° §G—R6ÖW&×WFF–öå&÷rÒ°¢–C¢7G&–æs°¢÷&væ—¦F–öåö–C¢7G&–æs°¢—5ö7F—fS¢&ööÆVã°§Ó° §G—R7V'67&—F–öåöÆ–7•&÷rÒ°¢7FGW3¢'G&–Æ–ær"Â&7F—fR"Â'7EöGVR"Â&6æ6VÆVB"Â&W‡—&VB#°¢G&–ÅöVæG5öC¢7G&–ærÂçVÆÃ°¢7W'&VçE÷W&–öEöVæC¢7G&–ærÂçVÆÃ°¢Ö…ö6ÖW&3¢çVÖ&W#°¢Ö…öÖVÖ&W'3¢çVÖ&W#°§Ó° ¦gVæ7F–öâB†ÆæwVvS¢ÆæwVvR’°¢–b†ÆæwVvRÓÓÒ&Vâ"’°¢&WGW&â°¢W–V'&÷s¢$6ÖW&7FGW2"À¢F—FÆS¢$6ÖW&7FGW2"À¢–çG&ó ¢$Ööæ—F÷"F†R6ÖW&2öbF†R7F—fR÷&væ—¦F–öâv—F†–âF†R7W'&VçBw&÷VæB66÷Râ"À¢7F—fT÷&væ—¦F–öäæ÷Df÷VæC¢$7F—fR÷&væ—¦F–öâæ÷Bf÷VæBâ"À¢ÆöDw&÷VæG4f–ÆVC¢$f–ÆVBFòÆöBw&÷VæG3¢"À¢ÆöD6ÖW&4f–ÆVC¢$f–ÆVBFòÆöB6ÖW&3¢"À¢ÆöD†VÇF„f–ÆVC¢$f–ÆVBFòÆöB6ÖW&7FGW3¢"À¢æô7F—fTw&÷VæG3 ¢%F†W&R&R7W'&VçFÇ’æò7F—fRw&÷VæG2f÷"F†R7F—fR÷&væ—¦F–öââ"À¢FVÖõ&VDöæÇ“¢$FVÖòÖöFS¢6†ævW2&RF—6&ÆVBâ"À¢7FGW56fVC¢$6ÖW&v26fVBâ"À¢6ÖW&&VÖ÷fVC¢$6ÖW&v2W&ÖæVçFÇ’&VÖ÷fVBâ"À¢6ÖW&Æ—7EF—FÆS¢$6ÖW&Æ—7B"À¢6ÖW&Æ—7EFW‡C ¢%f—6–&ÆR6ÖW&2öbF†R7F—fR÷&væ—¦F–öâv—F†–âF†RfÆ–Bw&÷VæB66÷Râ"À¢FD6ÖW&¢$FB6ÖW&"À¢æô6ÖW&4–å66÷UF—FÆS¢$æò6ÖW&2–â7W'&VçB66÷R"À¢æô6ÖW&4–å66÷UFW‡C ¢%F†W&R&Ræò6ÖW&2–âF†R7W'&VçBw&÷VæB66÷Râ"À¢öæÆ–æS¢$öæÆ–æR"À¢7FÆS¢%7FÆR"À¢öffÆ–æS¢$öffÆ–æR"À¢Væ¶æ÷vã¢%Væ¶æ÷vâ"À¢öæÆ–æUFW‡C¢$6ÖW&2v—F‚&V6VçB6–væÂ–ç6–FRF†RöæÆ–æRv–æF÷râ"À¢7FÆUFW‡C¢$6ÖW&2v—F‚FVÆ–VB'WBæ÷B–WB7&—F–6Â7FGW2â"À¢öffÆ–æUFW‡C¢$6ÖW&2v—F†÷WB6–væÂ&W–öæBF†RöffÆ–æRv–æF÷râ"À¢Væ¶æ÷våFW‡C¢$6ÖW&2v—F†÷WBW6&ÆRÆ7B6–væÂâ"À¢6ÖW&6öÃ¢$6ÖW&"À¢w&÷VæD6öÃ¢$Æö6F–öâ"À¢ÖWF†öD6öÃ¢$ÖWF†öB"À¢†VÇF„6öÃ¢$†VÇF‚"À¢7FGW46öÃ¢%7FGW2"À¢Æ7DfVVD6öÃ¢$–ævW7B"À¢6öæf–t6öÃ¢$6öæf–r"À¢Æö6F–öä6öÃ¢$Æö6F–öâ"À¢7F–öç46öÃ¢$7F–öç2"À¢†VÇF…'VÆW5&Vf—ƒ¢"¢†VÇF‚'VÆW2–â7W'&VçB66÷S¢"À¢7FÆTg&öÓ¢'7FÆRg&öÒ"À¢öffÆ–æTg&öÓ¢&öffÆ–æRg&öÒ"À¢Ö–ã¢&Ö–â"À¢§W7Dæ÷s¢&§W7Bæ÷r"À¢vôÖ–ã¢&Ö–âvò"À¢vô†÷W#¢&‚vò"À¢vôF“¢&Bvò"À¢7F—fS¢$7F—fR"À¢F—6&ÆVC¢$F—6&ÆVB"À¢ÖçVÃ¢$ÖçVÂ"À¢ÆÄÖWF†öG3¢$ÆÂÖWF†öG2"À¢F&vWD6ÖW&Ö—76–æs¢$Ö—76–ærF&vWB6ÖW&â"À¢–çfÆ–EF&vWE7FGW3¢$–çfÆ–BF&vWB7FGW2â"À¢F&vWD6ÖW&æ÷Df÷VæC¢%F&vWB6ÖW&æ÷Bf÷VæBâ"À¢7F÷$æ÷DÆÆ÷vVC¢$öæÇ’÷væW"÷"FÖ–â6âÖævR6ÖW&2â"À¢7F—fT÷&væ—¦F–öå&WV—&VC¢$7F—fR÷&væ—¦F–öâ6öçFW‡B&WV—&VB"À¢7F—fT÷&væ—¦F–öäÖ—76–æs¢$7F—fR÷&væ—¦F–öâæ÷Bf÷VæB"À¢ÆöEF&vWD6ÖW&f–ÆVC¢$f–ÆVBFòÆöBF&vWB6ÖW&¢"À¢6fT6ÖW&7FGW4f–ÆVC¢$f–ÆVBFò6fR6ÖW&7FGW3¢"À¢&VÖ÷fT6ÖW&f–ÆVC¢$f–ÆVBFò&VÖ÷fR6ÖW&¢"À¢æõ7V'67&—F–öäf÷VæC¢$æò7V'67&—F–öâf÷VæBf÷"7F—fR÷&væ—¦F–öâ"À¢ÆöE7V'67&—F–öåöÆ–7”f–ÆVC¢$f–ÆVBFòÆöB7V'67&—F–öâ6ÖW&öÆ–7“¢"À¢ÆöD7F—fT6ÖW&W6vTf–ÆVC¢$f–ÆVBFòÆöB7F—fR6ÖW&W6vS¢"À¢Ó°¢Ð ¢&WGW&â°¢W–V'&÷s¢$¶ÖW&7FGW2"À¢F—FÆS¢$¶ÖW&7FGW2"À¢–çG&ó ¢,9Æ&W'v6†R†–W"F–R¶ÖW&2FW"·F—fVâ÷&væ—6F–öâ–Ò·GVVÆÆVâ&Wf–W"Õ66÷Râ"À¢7F—fT÷&væ—¦F–öäæ÷Df÷VæC¢$·F—fR÷&væ—6F–öâæ–6‡BvVgVæFVââ"À¢ÆöDw&÷VæG4f–ÆVC¢$fV†ÆW"&V–ÒÆFVâFW"&Wf–W&S¢"À¢ÆöD6ÖW&4f–ÆVC¢$fV†ÆW"&V–ÒÆFVâFW"¶ÖW&3¢"À¢ÆöD†VÇF„f–ÆVC¢$fV†ÆW"&V–ÒÆFVâFW2¶ÖW&7FGW3¢"À¢æô7F—fTw&÷VæG3 ¢$l;Ç"F–R·F—fR÷&væ—6F–öâ6–æBFW'¦V—B¶V–æR·F—fVâ&Wf–W&Rf÷&†æFVââ"À¢FVÖõ&VDöæÇ“¢$FVÖòÔÖöGW3¢8FæFW'VævVâ6–æBFV·F—f–W'Bâ"À¢7FGW56fVC¢$¶ÖW&wW&FRvW7V–6†W'Bâ"À¢6ÖW&&VÖ÷fVC¢$¶ÖW&wW&FRFVW&†gBVçFfW&çBâ"À¢6ÖW&Æ—7EF—FÆS¢$¶ÖW&Æ—7FR"À¢6ÖW&Æ—7EFW‡C ¢%6–6‡F&&R¶ÖW&2FW"·F—fVâ÷&væ—6F–öâ–Ò|;ÆÇF–vVâ&Wf–W"Õ66÷Râ"À¢FD6ÖW&¢$¶ÖW&†–ç§Vl;ÆvVâ"À¢æô6ÖW&4–å66÷UF—FÆS¢$¶V–æR¶ÖW&2–Ò·GVVÆÆVâ66÷R"À¢æô6ÖW&4–å66÷UFW‡C ¢$l;Ç"FVâ·GVVÆÆVâ&Wf–W"Õ66÷R6–æB¶V–æR¶ÖW&2f÷&†æFVââ"À¢öæÆ–æS¢$öæÆ–æR"À¢7FÆS¢%fW&ÇFWB"À¢öffÆ–æS¢$öffÆ–æR"À¢Væ¶æ÷vã¢%Væ&V¶æçB"À¢öæÆ–æUFW‡C ¢$¶ÖW&2Ö—B·GVVÆÆVÒÆV&Vç7¦V–6†Vâ–ææW&†Æ"FW2öæÆ–æRÔfVç7FW'2â"À¢7FÆUFW‡C ¢$¶ÖW&2Ö—BfW'7:GFWFVÒÂ&W"æö6‚æ–6‡B·&—F—66†VÒ7FGW2â"À¢öffÆ–æUFW‡C ¢$¶ÖW&2ö†æRÆV&Vç7¦V–6†Vâ¦Vç6V—G2FW2öffÆ–æRÔfVç7FW'2â"À¢Væ¶æ÷våFW‡C ¢$¶ÖW&2ö†æRfW'vW'F&&W2ÆWG§FW2ÆV&Vç7¦V–6†Vââ"À¢6ÖW&6öÃ¢$¶ÖW&"À¢w&÷VæD6öÃ¢%7FæF÷'B"À¢ÖWF†öD6öÃ¢$ÖWF†öFR"À¢†VÇF„6öÃ¢$ÆV&Vâ"À¢7FGW46öÃ¢%7FGW2"À¢Æ7DfVVD6öÃ¢$–ævW7B"À¢6öæf–t6öÃ¢$6öæf–r"À¢Æö6F–öä6öÃ¢$÷'B"À¢7F–öç46öÃ¢$·F–öæVâ"À¢†VÇF…'VÆW5&Vf—ƒ¢"¢ÆV&Vç7¦V–6†VâÕ&VvVÆâ–Ò·GVVÆÆVâ66÷S¢"À¢7FÆTg&öÓ¢'fW&ÇFWB""À¢öffÆ–æTg&öÓ¢&öffÆ–æR""À¢Ö–ã¢&Ö–â"À¢§W7Dæ÷s¢&vW&FRV&Vâ"À¢vôÖ–ã¢'f÷"¶çÒÖ–â"À¢vô†÷W#¢'f÷"¶çÒ‚"À¢vôF“¢'f÷"¶çÒB"À¢7F—fS¢$·F—b"À¢F—6&ÆVC¢$FV·F—f–W'B"À¢ÖçVÃ¢$ÖçVVÆÂ"À¢ÆÄÖWF†öG3¢$ÆÆRÖWF†öFVâ"À¢F&vWD6ÖW&Ö—76–æs¢$fV†ÆVæFR¦–VÂÔ¶ÖW&â"À¢–çfÆ–EF&vWE7FGW3¢%Væ|;ÆÇF–vW"¦–VÂÕ7FGW2â"À¢F&vWD6ÖW&æ÷Df÷VæC¢%¦–VÂÔ¶ÖW&æ–6‡BvVgVæFVââ"À¢7F÷$æ÷DÆÆ÷vVC¢$çW"÷væW"öFW"FÖ–âL;Ç&fVâ¶ÖW&2fW'vÇFVââ"À¢7F—fT÷&væ—¦F–öå&WV—&VC¢$·F—fW"÷&væ—6F–öç6¶öçFW‡BW&f÷&FW&Æ–6‚"À¢7F—fT÷&væ—¦F–öäÖ—76–æs¢$·F—fR÷&væ—6F–öâæ–6‡BvVgVæFVâ"À¢ÆöEF&vWD6ÖW&f–ÆVC¢$fV†ÆW"&V–ÒÆFVâFW"¦–VÂÔ¶ÖW&¢"À¢6fT6ÖW&7FGW4f–ÆVC¢$fV†ÆW"&V–Ò7V–6†W&âFW2¶ÖW&Õ7FGW3¢"À¢&VÖ÷fT6ÖW&f–ÆVC¢$fV†ÆW"&V–ÒVçFfW&æVâFW"¶ÖW&¢"À¢æõ7V'67&—F–öäf÷VæC¢$¶V–â&òl;Ç"F–R·F—fR÷&væ—6F–öâvVgVæFVâ"À¢ÆöE7V'67&—F–öåöÆ–7”f–ÆVC¢$fV†ÆW"&V–ÒÆFVâFW"&òÔ¶ÖW&&VvVÆã¢"À¢ÆöD7F—fT6ÖW&W6vTf–ÆVC ¢$fV†ÆW"&V–ÒÆFVâFW"·F—fVâ¶ÖW&ÔçWG§Væs¢"À¢Ó°§Ð ¦6öç7B„TÅD…õ5DÄUôeDU%ôÔ”åUDU2Ò"¢c°¦6öç7B„TÅD…ôôddÄ”äUôeDU%ôÔ”åUDU2Ò#B¢c° ¦gVæ7F–öâFW&—fT†VÇF…7FGW2†Æ7E6VVäC¢7G&–ærÂçVÆÂ“¢6ÖW&†VÇF…&÷u²&†VÇF…÷7FGW2%Ò°¢–b‚Æ7E6VVäB’&WGW&â'Væ¶æ÷vâ#° ¢6öç7BÆ7E6VVåF–ÖRÒæWrFFR†Æ7E6VVäB’ævWEF–ÖR‚“°¢–b‚çVÖ&W"æ—4f–æ—FR†Æ7E6VVåF–ÖR’’&WGW&â'Væ¶æ÷vâ#° ¢6öç7BF–fdÖ–çWFW2ÒÖF‚æfÆö÷"‚„FFRææ÷r‚’ÒÆ7E6VVåF–ÖR’òc“° ¢–b†F–fdÖ–çWFW2ãÒ„TÅD…ôôddÄ”äUôeDU%ôÔ”åUDU2’&WGW&â&öffÆ–æR#°¢–b†F–fdÖ–çWFW2ãÒ„TÅD…õ5DÄUôeDU%ôÔ”åUDU2’&WGW&â'7FÆR#°¢&WGW&â&öæÆ–æR#°§Ð ¦gVæ7F–öâf÷&ÖE'VÆTGW&F–öâ†Ö–çWFW3¢çVÖ&W"ÂÆæwVvS¢ÆæwVvR’°¢6öç7BFW‡BÒB†ÆæwVvR“° ¢–b†Ö–çWFW2RcÓÓÒ’&WGW&âG¶Ö–çWFW2òcÒ†°¢&WGW&âG¶Ö–çWFW7ÒG·FW‡BæÖ–çÖ°§Ð  ¦gVæ7F–öâW‡G&7E&Wf–W$æÖR€¢fÇVS¢²æÖS¢7G&–ærÒÂ²æÖS¢7G&–ærÕµÒÂçVÆÀ¢“¢7G&–ær°¢–b‚fÇVR’&WGW&â.(	B#°¢–b„'&’æ—4'&’‡fÇVR’’&WGW&âfÇVU³ÓòææÖRóò.(	B#°¢&WGW&âfÇVRææÖRóò.(	B#°§Ð ¦gVæ7F–öâf—'7D6öæf–r€¢fÇVS¢6ÖW&–ævW7D6öæf–u&÷uµÒÂçVÆÂÂVæFVf–æV@¢“¢6ÖW&–ævW7D6öæf–u&÷rÂçVÆÂ°¢–b‚fÇVRÇÂfÇVRæÆVæwF‚ÓÓÒ’&WGW&âçVÆÃ°¢&WGW&âfÇVU³ÒóòçVÆÃ°§Ð ¦gVæ7F–öâ'V–ÆD†VÇF…'VÆW2€¢&÷w3¢6ÖW&†VÇF„Æ—7E&÷uµÒÀ¢ÆæwVvS¢ÆæwVvP¢“¢†VÇF…'VÆU&÷uµÒ°¢–b‡&÷w2æÆVæwF‚ÓÓÒ’&WGW&âµÓ° ¢6öç7BFW‡BÒB†ÆæwVvR“° ¢&WGW&â°¢°¢ÖWF†öD¶W“¢&ÆÂ"À¢ÖWF†öDÆ&VÃ¢FW‡BæÆÄÖWF†öG2À¢7FÆTgFW$Ö–çWFW3¢„TÅD…õ5DÄUôeDU%ôÔ”åUDU2À¢öffÆ–æTgFW$Ö–çWFW3¢„TÅD…ôôddÄ”äUôeDU%ôÔ”åUDU2À¢ÒÀ¢Ó°§Ð ¦gVæ7F–öâW‡G&7DvVô§6öäfVGW&W2†vVöÖWG'“¢Væ¶æ÷vâ“¢Væ¶æ÷våµÒ°¢–b€¢G—VöbvVöÖWG'’ÓÒ&ö&¦V7B"ÇÀ¢vVöÖWG'’ÓÓÒçVÆÂÇÀ¢‚'G—R"–âvVöÖWG'’¢’°¢&WGW&âµÓ°¢Ð ¢6öç7BG—RÒ†vVöÖWG'’2²G—Só¢Væ¶æ÷vâÒ’çG—S° ¢–b‡G—RÓÓÒ$fVGW&T6öÆÆV7F–öâ"’°¢6öç7BfVGW&W2Ò†vVöÖWG'’2²fVGW&W3ó¢Væ¶æ÷vâÒ’æfVGW&W3°¢&WGW&â'&’æ—4'&’†fVGW&W2’òfVGW&W2¢µÓ°¢Ð ¢–b‡G—RÓÓÒ$fVGW&R"’°¢&WGW&â¶vVöÖWG'•Ó°¢Ð ¢&WGW&âµÓ°§Ð ¦gVæ7F–öâ'V–ÆD&÷VæF'”vVô§6öâ†&÷VæF&–W3¢&Wf–W$&÷VæF'•&÷uµÒ“¢&÷VæF'”vVô§6öâ°¢&WGW&â°¢G—S¢$fVGW&T6öÆÆV7F–öâ"26öç7BÀ¢fVGW&W3¢&÷VæF&–W2æfÆDÖ‚†&÷VæF'’’Óà¢W‡G&7DvVô§6öäfVGW&W2†&÷VæF'’ævVöÖWG'’¢’À¢Ò2&÷VæF'”vVô§6öã°§Ð ¦gVæ7F–öâ'V–ÆE&WGW&åW&Â‡&×3¢°¢&Wf–W#ó¢7G&–ærÂçVÆÃ°¢6†ævVCó¢&ööÆVã°¢&VÖ÷fVCó¢&ööÆVã°¢FVÖõ&VDöæÇ“ó¢&ööÆVã°§Ò’°¢6öç7B6V&6‚ÒæWrU$Å6V&6…&×2‚“° ¢–b‡&×2ç&Wf–W"’6V&6‚ç6WB‚'&Wf–W""Â&×2ç&Wf–W"“°¢–b‡&×2æ6†ævVB’6V&6‚ç6WB‚&6†ævVB"Â#"“°¢–b‡&×2ç&VÖ÷fVB’6V&6‚ç6WB‚'&VÖ÷fVB"Â#"“°¢–b‡&×2æFVÖõ&VDöæÇ’’6V&6‚ç6WB‚&FVÖõ÷&VEööæÇ’"Â#"“° ¢6öç7BVW'’Ò6V&6‚çFõ7G&–ær‚“°¢&WGW&âVW'’òö6ÖW&2ö†VÇFƒòG·VW'—Ö¢"ö6ÖW&2ö†VÇF‚#°§Ð ¦7–æ2gVæ7F–öâÆöD6ÖW&f÷$×WFF–öâ‡&×3¢°¢÷&væ—¦F–öä–C¢7G&–æs°¢6ÖW&–C¢7G&–æs°§Ò’°¢6öç7B7W&6RÒ7W&6U6W'fW"‚“° ¢6öç7B²FFÂW'&÷"ÒÒv—B7W&6P¢æg&öÒ‚&6ÖW&2"¢ç6VÆV7B‚&–BÆ÷&væ—¦F–öåö–BÆ—5ö7F—fR"¢æW‚&÷&væ—¦F–öåö–B"Â&×2æ÷&væ—¦F–öä–B¢æW‚&–B"Â&×2æ6ÖW&–B¢æÖ–&U6–ævÆR‚“° ¢–b†W'&÷"’°¢F‡&÷ræWrW'&÷"†f–ÆVBFòÆöBF&vWB6ÖW&¢G¶W'&÷"æÖW76vWÖ“°¢Ð ¢&WGW&â†FF26ÖW&×WFF–öå&÷rÂçVÆÂ’óòçVÆÃ°§Ð ¦7–æ2gVæ7F–öâ6fT6ÖW&7FGW2†f÷&ÔFF¢f÷&ÔFF’°¢'W6R6W'fW"#° ¢6öç7B7G‚Òv—B&WV—&UF„66W72‚"ö6ÖW&2ö†VÇF‚"“°¢–b‚7G‚çW6W"’°¢F‡&÷ræWrW'&÷"‚$WF†VçF–6FVBW6W"&WV—&VB"“°¢Ð ¢6öç7B6öö¶–U7F÷&RÒv—B6öö¶–W2‚“°¢6öç7B7W&6RÒ7W&6U6W'fW"‚“° ¢6öç7B²FF¢&öf–ÆTFFÒÒv—B7W&6P¢æg&öÒ‚'&öf–ÆW2"¢ç6VÆV7B‚'&VfW'&VEöÆæwVvR"¢æW‚&–B"Â7G‚çW6W"æ–B¢æÖ–&U6–ævÆR‚“° ¢6öç7BÆæwVvRÒ&W6öÇfTÆæwVvR‡°¢6öö¶–TÆæwVvS¢6öö¶–U7F÷&RævWB„Äô4ÄUô4ôô´”R“òçfÇVRÀ¢&öf–ÆTÆæwVvS¢&öf–ÆTFFòç&VfW'&VEöÆæwVvRÀ¢Ò“° ¢6öç7BFW‡BÒB†ÆæwVvR“° ¢&VF—&V7D–dFVÖõw&—FR†7G‚Â'V–ÆE&WGW&åW&Â‡²FVÖõ&VDöæÇµã›h‘éì¶»§q«^uÍ•M•ÉÙ•È ¤ì((€½¹ÍÐì‘…Ñ„èÁÉ½™¥±•…Ñ„ô€ô…Ý…¥ÐÍÕÁ…‰…Í”(€€€€¹™É½´ ‰ÁÉ½™¥±•Ìˆ¤(€€€€¹Í•±•Ð ‰ÁÉ•™•ÉÉ•‘}±…¹Õ…”ˆ¤(€€€€¹•Ä ‰¥ˆ°Ñà¹ÕÍ•È¹¥¤(€€€€¹µ…å‰•M¥¹±” ¤ì((€½¹ÍÐ±…¹Õ…”€ôÉ•Í½±Ù•1…¹Õ…”¡ì(€€€½½­¥•1…¹Õ…”è½½­¥•MÑ½É”¹•Ð¡1=1}==-%¤ü¹Ù…±Õ”°(€€€ÁÉ½™¥±•1…¹Õ…”èÁÉ½™¥±•…Ñ„ü¹ÁÉ•™•ÉÉ•‘}±…¹Õ…”°(€ô¤ì((€½¹ÍÐÑ•áÐ€ôÐ¡±…¹Õ…”¤ì((€¥˜€ …Ñà¹…Ñ¥Ù•5•µ‰•ÉÍ¡¥À¤ì(€€€Ñ¡É½Ü¹•ÜÉÉ½È¡Ñ•áÐ¹…Ñ¥Ù•=É…¹¥é…Ñ¥½¹I•ÅÕ¥É•¤ì(€ô((€½¹ÍÐ…Ñ¥Ù•=É…¹¥é…Ñ¥½¸€ôÑà¹…Ñ¥Ù•5•µ‰•ÉÍ¡¥À¹½É…¹¥é…Ñ¥½¹Ìì(€½¹ÍÐ…Ñ½ÉI½±”€ôÑà¹…Ñ¥Ù•5•µ‰•ÉÍ¡¥À¹É½±”ì(€½¹ÍÐ…¹5…¹…•…µ•É…Ì€ô…Ñ½ÉI½±”€ôôô€‰½Ý¹•Èˆñð…Ñ½ÉI½±”€ôôô€‰…‘µ¥¸ˆì(€½¹ÍÐ¥Í•µ¼€ôÑà¹¥Í•µ¼ì((€½¹ÍÐÍ•…É¡A…É…µÌ€ôÁÉ½ÁÌü¹Í•…É¡A…É…µÌ(€€€€ü…Ý…¥ÐAÉ½µ¥Í”¹É•Í½±Ù”¡ÁÉ½ÁÌ¹Í•…É¡A…É…µÌ¤(€€€€èÕ¹‘•™¥¹•ì((€½¹ÍÐÉ…ÝI•Ù¥•È€ôÍ•…É¡A…É…µÌü¹É•Ù¥•Èì(€½¹ÍÐ¡…¹•€ôÍ•…É¡A…É…µÌü¹¡…¹•€ôôô€ˆÄˆì(€½¹ÍÐÉ•µ½Ù•€ôÍ•…É¡A…É…µÌü¹É•µ½Ù•€ôôô€ˆÄˆì(€½¹ÍÐ‘•µ½I•…‘=¹±ä€ôÍ•…É¡A…É…µÌü¹‘•µ½}É•…‘}½¹±ä€ôôô€ˆÄˆì((€¥˜€ ……Ñ¥Ù•=É…¹¥é…Ñ¥½¸¤ì(€€€É•ÑÕÉ¸€ (€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•ÈµÉ½Í”´ÌÀÀ¼ÈÀ‰œµÉ½Í”´ÌÀÀ¼ÄÀÀ´ÐÑ•áÐµÍ´Ñ•áÐµÉ½Í”´ÄÀÀˆø(€€€€€€€€€íÑ•áÐ¹…Ñ¥Ù•=É…¹¥é…Ñ¥½¹9½Ñ½Õ¹‘ô(€€€€€€€€ð½‘¥Øø(€€€€€€ð½µ…¥¸ø(€€€€¤ì(€ô((€½¹ÍÐì‘…Ñ„èÉ•Ù¥•ÉÍ…Ñ„°•ÉÉ½ÈèÉ•Ù¥•ÉÍÉÉ½Èô€ô…Ý…¥ÐÍÕÁ…‰…Í”(€€€€¹™É½´ ‰É•Ù¥•ÉÌˆ¤(€€€€¹Í•±•Ð ‰¥±¹…µ”ˆ¤(€€€€¹•Ä ‰½É…¹¥é…Ñ¥½¹}¥ˆ°…Ñ¥Ù•=É…¹¥é…Ñ¥½¸¹¥¤(€€€€¹•Ä ‰ÍÑ…ÑÕÌˆ°€‰…Ñ¥Ù”ˆ¤(€€€€¹½É‘•È ‰¹…µ”ˆ°ì…Í•¹‘¥¹œèÑÉÕ”ô¤ì((€¥˜€¡É•Ù¥•ÉÍÉÉ½È¤ì(€€€É•ÑÕÉ¸€ (€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•ÈµÉ½Í”´ÌÀÀ¼ÈÀ‰œµÉ½Í”´ÌÀÀ¼ÄÀÀ´ÐÑ•áÐµÍ´Ñ•áÐµÉ½Í”´ÄÀÀˆø(€€€€€€€€€íÑ•áÐ¹±½…‘É½Õ¹‘Í…¥±•‘ôíÉ•Ù¥•ÉÍÉÉ½È¹µ•ÍÍ…•ô(€€€€€€€€ð½‘¥Øø(€€€€€€ð½µ…¥¸ø(€€€€¤ì(€ô((€½¹ÍÐÉ•Ù¥•ÉÌ€ô€¡É•Ù¥•ÉÍ…Ñ„€üümt¤…ÌI•Ù¥•ÉI½Ýmtì(€½¹ÍÐ…±±½Ý•‘I•Ù¥•ÉÌèI•Ù¥•É=ÁÑ¥½¹mt€ôÉ•Ù¥•ÉÌ¹µ…À ¡É•Ù¥•È¤€ôø€¡ì(€€€¥èÉ•Ù¥•È¹¥°(€€€¹…µ”èÉ•Ù¥•È¹¹…µ”°(€ô¤¤ì(€½¹ÍÐÉ•Ù¥•ÉM½Á”€ôÉ•Í½±Ù•I•Ù¥•ÉM½Á”¡É…ÝI•Ù¥•È°…±±½Ý•‘I•Ù¥•ÉÌ¤ì(€½¹ÍÐ…±±½Ý•‘I•Ù¥•É%‘Ì€ô…±±½Ý•‘I•Ù¥•ÉÌ¹µ…À ¡É•Ù¥•È¤€ôøÉ•Ù¥•È¹¥¤ì((€¥˜€¡…±±½Ý•‘I•Ù¥•É%‘Ì¹±•¹Ñ €ôôô€À¤ì(€€€É•ÑÕÉ¸€ (€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø((€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•ÈµÝ¡¥Ñ”¼ÄÀ‰œµÝ¡¥Ñ”¼ÔÀ´ÐÑ•áÐµÍ´Ñ•áÐµÝ¡¥Ñ”¼Øàˆø(€€€€€€€€€íÑ•áÐ¹¹½Ñ¥Ù•É½Õ¹‘Íô(€€€€€€€€ð½‘¥Øø(€€€€€€ð½µ…¥¸ø(€€€€¤ì(€ô((€±•Ð…µ•É…ÍEÕ•Éä€ôÍÕÁ…‰…Í”(€€€€¹™É½´ ‰…µ•É…Ìˆ¤(€€€€¹Í•±•Ð¡€(€€€€€¥°(€€€€€¹…µ”°(€€€€€É•Ù¥•É}¥°(€€€€€¥µÁ½ÉÑ}µ•Ñ¡½°(€€€€€Ñ•¡¹¥…±}¹…µ”°(€€€€€¥Í}…Ñ¥Ù”°(€€€€€±½…Ñ¥½¹}¹…µ”°(€€€€€±…Ñ¥ÑÕ‘”°(€€€€€±½¹¥ÑÕ‘”°(€€€€€‘¥É•Ñ¥½¹}‘•œ°(€€€€€¹½Ñ•Ì°(€€€€€É•Ù¥•ÉÌ¡¹…µ”¤°(€€€€€…µ•É…}¥¹•ÍÑ}½¹™¥Ì (€€€€€€€µ•Ñ¡½°(€€€€€€€¥Í}…Ñ¥Ù”°(€€€€€€€ÍµÑÁ}…±¥…Ì°(€€€€€€€™ÑÁ}ÕÍ•É¹…µ”°(€€€€€€€¥µ•¤°(€€€€€€€™ÑÁ}Á…ÍÍÝ½É°(€€€€€€€™ÑÁ}¥¹‰½á}Á…Ñ °(€€€€€€€µ…¹Õ…±}±…‰•°°(€€€€€€€¹½Ñ•Ì°(€€€€€€€¥¹•ÍÑ}Ñ½­•¸°(€€€€€€€Ù•¹‘½È°(€€€€€€€•áÑ•É¹…±}­•ä°(€€€€€€€ÁÉ½Ù¥Í¥½¹¥¹}ÍÑ…ÑÕÌ°(€€€€€€€™ÑÁ}¡½ÍÐ°(€€€€€€€™ÑÁ}Á½ÉÐ°(€€€€€€€ÁÉ½Ù¥Í¥½¹•‘}…Ð°(€€€€€€€‘•ÁÉ½Ù¥Í¥½¹•‘}…Ð°(€€€€€€€±…ÍÑ}ÁÉ½Ù¥Í¥½¹¥¹}•ÉÉ½È(€€€€€€¤(€€€€¤(€€€€¹•Ä ‰½É…¹¥é…Ñ¥½¹}¥ˆ°…Ñ¥Ù•=É…¹¥é…Ñ¥½¸¹¥¤(€€€€¹½É‘•È ‰¹…µ”ˆ°ì…Í•¹‘¥¹œèÑÉÕ”ô¤ì((€…µ•É…ÍEÕ•Éä€ô(€€€É•Ù¥•ÉM½Á”¹ÑåÁ”€ôôô€‰Í¥¹±”ˆ(€€€€€€ü…µ•É…ÍEÕ•Éä¹•Ä ‰É•Ù¥•É}¥ˆ°É•Ù¥•ÉM½Á”¹É•Ù¥•É%¤(€€€€€€è…µ•É…ÍEÕ•Éä¹¥¸ ‰É•Ù¥•É}¥ˆ°…±±½Ý•‘I•Ù¥•É%‘Ì¤ì((€½¹ÍÐì‘…Ñ„è…µ•É…Í…Ñ„°•ÉÉ½Èè…µ•É…ÍÉÉ½Èô€ô…Ý…¥Ð…µ•É…ÍEÕ•Éäì((€¥˜€¡…µ•É…ÍÉÉ½È¤ì(€€€É•ÑÕÉ¸€ (€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•ÈµÉ½Í”´ÌÀÀ¼ÈÀ‰œµÉ½Í”´ÌÀÀ¼ÄÀÀ´ÐÑ•áÐµÍ´Ñ•áÐµÉ½Í”´ÄÀÀˆø(€€€€€€€€€íÑ•áÐ¹±½…‘…µ•É…Í…¥±•‘ôí…µ•É…ÍÉÉ½È¹µ•ÍÍ…•ô(€€€€€€€€ð½‘¥Øø(€€€€€€ð½µ…¥¸ø(€€€€¤ì(€ô((€½¹ÍÐ…µ•É…	…Í•I½ÝÌ€ô€¡…µ•É…Í…Ñ„€üümt¤…Ì…µ•É…	…Í•I½Ýmtì(€½¹ÍÐ…µ•É…%‘Ì€ô…µ•É…	…Í•I½ÝÌ¹µ…À ¡…µ•É„¤€ôø…µ•É„¹¥¤ì((€±•Ð¡•…±Ñ¡I½ÝÌè…µ•É…!•…±Ñ¡I½Ýmt€ômtì((€¥˜€¡…µ•É…%‘Ì¹±•¹Ñ €ø€À¤ì(€€€½¹ÍÐì‘…Ñ„è¡•…±Ñ¡…Ñ„°•ÉÉ½Èè¡•…±Ñ¡ÉÉ½Èô€ô…Ý…¥ÐÍÕÁ…‰…Í”(€€€€€€¹™É½´ ‰…µ•É…}¡•…±Ñ ˆ¤(€€€€€€¹Í•±•Ð (€€€€€€€€‰¥±±…ÍÑ}Í••¹}…Ð±ÍÑ…±•}…™Ñ•É}µ¥¹ÕÑ•Ì±½™™±¥¹•}…™Ñ•É}µ¥¹ÕÑ•Ì±¡•…±Ñ¡}ÍÑ…ÑÕÌˆ(€€€€€€¤(€€€€€€¹¥¸ ‰¥ˆ°…µ•É…%‘Ì¤ì((€€€¥˜€¡¡•…±Ñ¡ÉÉ½È¤ì(€€€€€É•ÑÕÉ¸€ (€€€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•ÈµÉ½Í”´ÌÀÀ¼ÈÀ‰œµÉ½Í”´ÌÀÀ¼ÄÀÀ´ÐÑ•áÐµÍ´Ñ•áÐµÉ½Í”´ÄÀÀˆø(€€€€€€€€€€€íÑ•áÐ¹±½…‘!•…±Ñ¡…¥±•‘ôí¡•…±Ñ¡ÉÉ½È¹µ•ÍÍ…•ô(€€€€€€€€€€ð½‘¥Øø(€€€€€€€€ð½µ…¥¸ø(€€€€€€¤ì(€€€ô((€€€¡•…±Ñ¡I½ÝÌ€ô€¡¡•…±Ñ¡…Ñ„€üümt¤…Ì…µ•É…!•…±Ñ¡I½Ýmtì(€ô((€½¹ÍÐ¡•…±Ñ¡	å%€ô¹•Ü5…À¡¡•…±Ñ¡I½ÝÌ¹µ…À ¡É½Ü¤€ôømÉ½Ü¹¥°É½Ýt¤¤ì((€½¹ÍÐÉ½ÝÌè…µ•É…!•…±Ñ¡1¥ÍÑI½Ýmt€ô…µ•É…	…Í•I½ÝÌ¹µ…À ¡…µ•É„¤€ôøì(€€€½¹ÍÐ¡•…±Ñ €ô¡•…±Ñ¡	å%¹•Ð¡…µ•É„¹¥¤ì(€€€½¹ÍÐ½¹™¥œ€ô™¥ÉÍÑ½¹™¥œ¡…µ•É„¹…µ•É…}¥¹•ÍÑ}½¹™¥Ì¤ì((€€€É•ÑÕÉ¸ì(€€€€€¥è…µ•É„¹¥°(€€€€€¹…µ”è…µ•É„¹¹…µ”°(€€€€€É•Ù¥•É}¥è…µ•É„¹É•Ù¥•É}¥°(€€€€€É•Ù¥•É}¹…µ”è•áÑÉ…ÑI•Ù¥•É9…µ”¡…µ•É„¹É•Ù¥•ÉÌ¤°(€€€€€¥µÁ½ÉÑ}µ•Ñ¡½è…µ•É„¹¥µÁ½ÉÑ}µ•Ñ¡½°(€€€€€Ñ•¡¹¥…±}¹…µ”è…µ•É„¹Ñ•¡¹¥…±}¹…µ”€üü¹Õ±°°(€€€€€¥Í}…Ñ¥Ù”è…µ•É„¹¥Í}…Ñ¥Ù”°(€€€€€±½…Ñ¥½¹}¹…µ”è…µ•É„¹±½…Ñ¥½¹}¹…µ”€üü¹Õ±°°(€€€€€±…Ñ¥ÑÕ‘”è…µ•É„¹±…Ñ¥ÑÕ‘”€üü¹Õ±°°(€€€€€±½¹¥ÑÕ‘”è…µ•É„¹±½¹¥ÑÕ‘”€üü¹Õ±°°(€€€€€‘¥É•Ñ¥½¹}‘•œè…µ•É„¹‘¥É•Ñ¥½¹}‘•œ€üü¹Õ±°°(€€€€€¹½Ñ•Ìè…µ•É„¹¹½Ñ•Ì€üü¹Õ±°°(€€€€€±…ÍÑ}Í••¹}…Ðè¡•…±Ñ ü¹±…ÍÑ}Í••¹}…Ð€üü¹Õ±°°(€€€€€ÍÑ…±•}…™Ñ•É}µ¥¹ÕÑ•Ìè!1Q!}MQ1}QI}5%9UQL°(€€€€€½™™±¥¹•}…™Ñ•É}µ¥¹ÕÑ•Ìè!1Q!}=1%9}QI}5%9UQL°(€€€€€¡•…±Ñ¡}ÍÑ…ÑÕÌè‘•É¥Ù•!•…±Ñ¡MÑ…ÑÕÌ¡¡•…±Ñ ü¹±…ÍÑ}Í••¹}…Ð€üü¹Õ±°¤°(€€€€€½¹™¥}µ•Ñ¡½è½¹™¥œü¹µ•Ñ¡½€üü¹Õ±°°(€€€€€½¹™¥}¥Í}…Ñ¥Ù”è½¹™¥œü¹¥Í}…Ñ¥Ù”€üü¹Õ±°°(€€€€€½¹™¥}ÍµÑÁ}…±¥…Ìè½¹™¥œü¹ÍµÑÁ}…±¥…Ì€üü¹Õ±°°(€€€€€½¹™¥}™ÑÁ}ÕÍ•É¹…µ”è½¹™¥œü¹™ÑÁ}ÕÍ•É¹…µ”€üü¹Õ±°°(€€€€€½¹™¥}¥µ•¤è½¹™¥œü¹¥µ•¤€üü¹Õ±°°(€€€€€½¹™¥}™ÑÁ}Á…ÍÍÝ½Éè½¹™¥œü¹™ÑÁ}Á…ÍÍÝ½É€üü¹Õ±°°(€€€€€½¹™¥}™ÑÁ}¥¹‰½á}Á…Ñ è½¹™¥œü¹™ÑÁ}¥¹‰½á}Á…Ñ €üü¹Õ±°°(€€€€€½¹™¥}µ…¹Õ…±}±…‰•°è½¹™¥œü¹µ…¹Õ…±}±…‰•°€üü¹Õ±°°(€€€€€½¹™¥}¹½Ñ•Ìè½¹™¥œü¹¹½Ñ•Ì€üü¹Õ±°°(€€€€€½¹™¥}¥¹•ÍÑ}Ñ½­•¸è½¹™¥œü¹¥¹•ÍÑ}Ñ½­•¸€üü¹Õ±°°(€€€€€½¹™¥}Ù•¹‘½Èè½¹™¥œü¹Ù•¹‘½È€üü¹Õ±°°(€€€€€½¹™¥}•áÑ•É¹…±}­•äè½¹™¥œü¹•áÑ•É¹…±}­•ä€üü¹Õ±°°(€€€€€½¹™¥}ÁÉ½Ù¥Í¥½¹¥¹}ÍÑ…ÑÕÌè½¹™¥œü¹ÁÉ½Ù¥Í¥½¹¥¹}ÍÑ…ÑÕÌ€üü¹Õ±°°(€€€€€½¹™¥}™ÑÁ}¡½ÍÐè½¹™¥œü¹™ÑÁ}¡½ÍÐ€üü¹Õ±°°(€€€€€½¹™¥}™ÑÁ}Á½ÉÐè½¹™¥œü¹™ÑÁ}Á½ÉÐ€üü¹Õ±°°(€€€€€½¹™¥}ÁÉ½Ù¥Í¥½¹•‘}…Ðè½¹™¥œü¹ÁÉ½Ù¥Í¥½¹•‘}…Ð€üü¹Õ±°°(€€€€€½¹™¥}‘•ÁÉ½Ù¥Í¥½¹•‘}…Ðè½¹™¥œü¹‘•ÁÉ½Ù¥Í¥½¹•‘}…Ð€üü¹Õ±°°(€€€€€½¹™¥}±…ÍÑ}ÁÉ½Ù¥Í¥½¹¥¹}•ÉÉ½Èè½¹™¥œü¹±…ÍÑ}ÁÉ½Ù¥Í¥½¹¥¹}•ÉÉ½È€üü¹Õ±°°(€€€ôì(€ô¤ì((€½¹ÍÐÍ½Á•‘I•Ù¥•É%‘Ì€ô(€€€É•Ù¥•ÉM½Á”¹ÑåÁ”€ôôô€‰Í¥¹±”ˆ€ümÉ•Ù¥•ÉM½Á”¹É•Ù¥•É%‘t€è…±±½Ý•‘I•Ù¥•É%‘Ìì((€½¹ÍÐì‘…Ñ„è‰½Õ¹‘…É¥•Í…Ñ„°•ÉÉ½Èè‰½Õ¹‘…É¥•ÍÉÉ½Èô€ô…Ý…¥ÐÍÕÁ…‰…Í”(€€€€¹™É½´ ‰É•Ù¥•É}‰½Õ¹‘…É¥•Ìˆ¤(€€€€¹Í•±•Ð ‰•½µ•ÑÉäˆ¤(€€€€¹•Ä ‰½É…¹¥é…Ñ¥½¹}¥ˆ°…Ñ¥Ù•=É…¹¥é…Ñ¥½¸¹¥¤(€€€€¹¥¸ ‰É•Ù¥•É}¥ˆ°Í½Á•‘I•Ù¥•É%‘Ì¤ì((€¥˜€¡‰½Õ¹‘…É¥•ÍÉÉ½È¤ì(€€€É•ÑÕÉ¸€ (€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•ÈµÉ½Í”´ÌÀÀ¼ÈÀ‰œµÉ½Í”´ÌÀÀ¼ÄÀÀ´ÐÑ•áÐµÍ´Ñ•áÐµÉ½Í”´ÄÀÀˆø(€€€€€€€€€í‰½Õ¹‘…É¥•ÍÉÉ½È¹µ•ÍÍ…•ô(€€€€€€€€ð½‘¥Øø(€€€€€€ð½µ…¥¸ø(€€€€¤ì(€ô((€½¹ÍÐ‰½Õ¹‘…Éå•½)Í½¸€ô‰Õ¥±‘	½Õ¹‘…Éå•½)Í½¸ (€€€€¡‰½Õ¹‘…É¥•Í…Ñ„€üümt¤…ÌI•Ù¥•É	½Õ¹‘…ÉåI½Ýmt(€€¤ì((€½¹ÍÐì‘…Ñ„èµ…Á=‰©•ÑÍ…Ñ„°•ÉÉ½Èèµ…Á=‰©•ÑÍÉÉ½Èô€ô…Ý…¥ÐÍÕÁ…‰…Í”(€€€€¹™É½´ ‰É•Ù¥•É}µ…Á}½‰©•ÑÌˆ¤(€€€€¹Í•±•Ð ‰¥±É•Ù¥•É}¥±ÑåÁ”±¹…µ”±‘•ÍÉ¥ÁÑ¥½¸±±…Ñ¥ÑÕ‘”±±½¹¥ÑÕ‘”±ÍÑ…ÑÕÌˆ¤(€€€€¹•Ä ‰½É…¹¥é…Ñ¥½¹}¥ˆ°…Ñ¥Ù•=É…¹¥é…Ñ¥½¸¹¥¤(€€€€¹¥¸ ‰É•Ù¥•É}¥ˆ°Í½Á•‘I•Ù¥•É%‘Ì¤(€€€€¹½É‘•È ‰¹…µ”ˆ°ì…Í•¹‘¥¹œèÑÉÕ”ô¤ì((€¥˜€¡µ…Á=‰©•ÑÍÉÉ½È¤ì(€€€É•ÑÕÉ¸€ (€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•ÈµÉ½Í”´ÌÀÀ¼ÈÀ‰œµÉ½Í”´ÌÀÀ¼ÄÀÀ´ÐÑ•áÐµÍ´Ñ•áÐµÉ½Í”´ÄÀÀˆø(€€€€€€€€€íµ…Á=‰©•ÑÍÉÉ½È¹µ•ÍÍ…•ô(€€€€€€€€ð½‘¥Øø(€€€€€€ð½µ…¥¸ø(€€€€¤ì(€ô((€½¹ÍÐµ…Á=‰©•ÑÌ€ô€¡µ…Á=‰©•ÑÍ…Ñ„€üümt¤…ÌI•Ù¥•É5…Á=‰©•ÑI½Ýmtì((€½¹ÍÐ½¹±¥¹•½Õ¹Ð€ôÉ½ÝÌ¹™¥±Ñ•È ¡É½Ü¤€ôøÉ½Ü¹¡•…±Ñ¡}ÍÑ…ÑÕÌ€ôôô€‰½¹±¥¹”ˆ¤¹±•¹Ñ ì(€½¹ÍÐÍÑ…±•½Õ¹Ð€ôÉ½ÝÌ¹™¥±Ñ•È ¡É½Ü¤€ôøÉ½Ü¹¡•…±Ñ¡}ÍÑ…ÑÕÌ€ôôô€‰ÍÑ…±”ˆ¤¹±•¹Ñ ì(€½¹ÍÐ½™™±¥¹•½Õ¹Ð€ôÉ½ÝÌ¹™¥±Ñ•È ¡É½Ü¤€ôøÉ½Ü¹¡•…±Ñ¡}ÍÑ…ÑÕÌ€ôôô€‰½™™±¥¹”ˆ¤¹±•¹Ñ ì(€½¹ÍÐÕ¹­¹½Ý¹½Õ¹Ð€ôÉ½ÝÌ¹™¥±Ñ•È ¡É½Ü¤€ôøÉ½Ü¹¡•…±Ñ¡}ÍÑ…ÑÕÌ€ôôô€‰Õ¹­¹½Ý¸ˆ¤¹±•¹Ñ ì((€½¹ÍÐ¡•…±Ñ¡IÕ±•Ì€ô‰Õ¥±‘!•…±Ñ¡IÕ±•Ì¡É½ÝÌ°±…¹Õ…”¤ì(€½¹ÍÐ¡•…±Ñ¡IÕ±•!¥¹Ð€ô(€€€¡•…±Ñ¡IÕ±•Ì¹±•¹Ñ €ø€À(€€€€€€ü¡•…±Ñ¡IÕ±•Ì(€€€€€€€€€€¹µ…À (€€€€€€€€€€€€¡ÉÕ±”¤€ôø(€€€€€€€€€€€€€€‘íÉÕ±”¹µ•Ñ¡½‘1…‰•±ôè€‘íÑ•áÐ¹ÍÑ…±•É½µô€‘í™½Éµ…ÑIÕ±•ÕÉ…Ñ¥½¸¡ÉÕ±”¹ÍÑ…±•™Ñ•É5¥¹ÕÑ•Ì°±…¹Õ…”¥ô°€‘íÑ•áÐ¹½™™±¥¹•É½µô€‘í™½Éµ…ÑIÕ±•ÕÉ…Ñ¥½¸¡ÉÕ±”¹½™™±¥¹•™Ñ•É5¥¹ÕÑ•Ì°±…¹Õ…”¥õ€(€€€€€€€€€€¤(€€€€€€€€€€¹©½¥¸ ˆƒ
-Ü€ˆ¤(€€€€€€è¹Õ±°ì((€É•ÑÕÉ¸€ (€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰ÍÁ…”µä´àˆø(€€€€€€ñA…•!•…‘•ÈÑ•áÐõíÑ•áÑô€¼ø((€€€€€í‘•µ½I•…‘=¹±ä€ü€ (€€€€€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•Èµ…µ‰•È´ÌÀÀ¼ÈÀ‰œµ…µ‰•È´ÌÀÀ¼ÄÀÀ´Ðˆø(€€€€€€€€€€ñÀ±…ÍÍ9…µ”ô‰Ñ•áÐµÍ´Ñ•áÐµ…µ‰•È´ÄÀÀˆùíÑ•áÐ¹‘•µ½I•…‘=¹±åôð½Àø(€€€€€€€€ð½Í•Ñ¥½¸ø(€€€€€€¤€è¹Õ±±ô((€€€€€í¡…¹•€ü€ (€€€€€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•Èµ•µ•É…±´ÌÀÀ¼ÈÀ‰œµ•µ•É…±´ÌÀÀ¼ÄÀÀ´Ðˆø(€€€€€€€€€€ñÀ±…ÍÍ9…µ”ô‰Ñ•áÐµÍ´Ñ•áÐµ•µ•É…±´ÄÀÀˆùíÑ•áÐ¹ÍÑ…ÑÕÍM…Ù•‘ôð½Àø(€€€€€€€€ð½Í•Ñ¥½¸ø(€€€€€€¤€è¹Õ±±ô((€€€€€íÉ•µ½Ù•€ü€ (€€€€€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•Èµ•µ•É…±´ÌÀÀ¼ÈÀ‰œµ•µ•É…±´ÌÀÀ¼ÄÀÀ´Ðˆø(€€€€€€€€€€ñÀ±…ÍÍ9…µ”ô‰Ñ•áÐµÍ´Ñ•áÐµ•µ•É…±´ÄÀÀˆùíÑ•áÐ¹…µ•É…I•µ½Ù•‘ôð½Àø(€€€€€€€€ð½Í•Ñ¥½¸ø(€€€€€€¤€è¹Õ±±ô((€€€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰É¥…À´ÐµéÉ¥µ½±Ì´Ðˆø(€€€€€€€€ñMÑ…Ñ…ÉÑ¥Ñ±”õíÑ•áÐ¹½¹±¥¹•ôÙ…±Õ”õí½¹±¥¹•½Õ¹ÑôÑ•áÐõíÑ•áÐ¹½¹±¥¹•Q•áÑô€¼ø(€€€€€€€€ñMÑ…Ñ…ÉÑ¥Ñ±”õíÑ•áÐ¹ÍÑ…±•ôÙ…±Õ”õíÍÑ…±•½Õ¹ÑôÑ•áÐõíÑ•áÐ¹ÍÑ…±•Q•áÑô€¼ø(€€€€€€€€ñMÑ…Ñ…ÉÑ¥Ñ±”õíÑ•áÐ¹½™™±¥¹•ôÙ…±Õ”õí½™™±¥¹•½Õ¹ÑôÑ•áÐõíÑ•áÐ¹½™™±¥¹•Q•áÑô€¼ø(€€€€€€€€ñMÑ…Ñ…ÉÑ¥Ñ±”õíÑ•áÐ¹Õ¹­¹½Ý¹ôÙ…±Õ”õíÕ¹­¹½Ý¹½Õ¹ÑôÑ•áÐõíÑ•áÐ¹Õ¹­¹½Ý¹Q•áÑô€¼ø(€€€€€€ð½Í•Ñ¥½¸ø((€€€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈáÁát‰½É‘•È‰½É‘•ÈµÝ¡¥Ñ”¼ÄÀ‰œµÝ¡¥Ñ”¼Ô‰…­‘É½Àµ‰±ÕÈµÍ´ˆø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™±•à¥Ñ•µÌµ•¹Ñ•È©ÕÍÑ¥™äµ‰•ÑÝ••¸‰½É‘•Èµˆ‰½É‘•ÈµÝ¡¥Ñ”¼àÁà´ØÁä´Ðˆø(€€€€€€€€€€ñ‘¥Øø(€€€€€€€€€€€€ñ È±…ÍÍ9…µ”ô‰Ñ•áÐµ±œ™½¹Ðµµ•‘¥Õ´Ñ•áÐµÝ¡¥Ñ”ˆø(€€€€€€€€€€€€€íÑ•áÐ¹…µ•É…1¥ÍÑQ¥Ñ±•ô(€€€€€€€€€€€€ð½ Èø(€€€€€€€€€€€€ñÀ±…ÍÍ9…µ”ô‰µÐ´ÄÑ•áÐµÍ´Ñ•áÐµÝ¡¥Ñ”¼ØÔˆùíÑ•áÐ¹…µ•É…1¥ÍÑQ•áÑôð½Àø(€€€€€€€€€€ð½‘¥Øø((€€€€€€€€€€ñ1¥¹¬(€€€€€€€€€€€¡É•˜ôˆ½…µ•É…Ì½¹•Üˆ(€€€€€€€€€€€±…ÍÍ9…µ”ô‰É½Õ¹‘•µ™Õ±°‰½É‘•È‰½É‘•ÈµÝ¡¥Ñ”¼ÄÀ‰œµÝ¡¥Ñ”¼ÔÁà´ÌÁä´ÈÑ•áÐµÍ´Ñ•áÐµÝ¡¥Ñ”¼Üà¡½Ù•Èé‰½É‘•Èµ…µ‰•È´ÌÀÀ¼ÈÀ¡½Ù•Èé‰œµÝ¡¥Ñ”¼à¡½Ù•ÈéÑ•áÐµÝ¡¥Ñ”ˆ(€€€€€€€€€€ø(€€€€€€€€€€€íÑ•áÐ¹…‘‘…µ•É…ô(€€€€€€€€€€ð½1¥¹¬ø(€€€€€€€€ð½‘¥Øø((€€€€€€€íÉ½ÝÌ¹±•¹Ñ €ø€À€ü€ (€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰½Ù•É™±½Üµàµ…ÕÑ¼ˆø(€€€€€€€€€€€€ñÑ…‰±”±…ÍÍ9…µ”ô‰µ¥¸µÜµ™Õ±°Ñ•áÐµÍ´ˆø(€€€€€€€€€€€€€€ñÑ¡•…±…ÍÍ9…µ”ô‰‰œµÝ¡¥Ñ”¼ÔÑ•áÐµ±•™ÐÑ•áÐµÝ¡¥Ñ”¼ÔÔˆø(€€€€€€€€€€€€€€€€ñÑÈø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹…µ•É…½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹É½Õ¹‘½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹µ•Ñ¡½‘½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹ÍÑ…ÑÕÍ½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹¡•…±Ñ¡½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹±…ÍÑ••‘½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹½¹™¥½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…Àˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹±½…Ñ¥½¹½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€€€ñÑ ±…ÍÍ9…µ”ô‰Áà´ØÁä´Ì™½¹Ðµµ•‘¥Õ´Ý¡¥Ñ•ÍÁ…”µ¹½ÝÉ…ÀÑ•áÐµÉ¥¡Ðˆø(€€€€€€€€€€€€€€€€€€€íÑ•áÐ¹…Ñ¥½¹Í½±ô(€€€€€€€€€€€€€€€€€€ð½Ñ ø(€€€€€€€€€€€€€€€€ð½ÑÈø(€€€€€€€€€€€€€€ð½Ñ¡•…ø((€€€€€€€€€€€€€€ñÑ‰½‘äø(€€€€€€€€€€€€€€€íÉ½ÝÌ¹µ…À ¡É½Ü¤€ôø€ (€€€€€€€€€€€€€€€€€€ñ…µ•É…Q…‰±•I½Ü(€€€€€€€€€€€€€€€€€€€­•äõíÉ½Ü¹¥‘ô(€€€€€€€€€€€€€€€€€€€É½ÜõíÉ½Ýô(€€€€€€€€€€€€€€€€€€€…¹5…¹…•…µ•É…Ìõí…¹5…¹…•…µ•É…Íô(€€€€€€€€€€€€€€€€€€€É•ÑÕÉ¹I•Ù¥•ÈõíÉ…ÝI•Ù¥•È€üü€ˆ‰ô(€€€€€€€€€€€€€€€€€€€Í…Ù•Ñ¥½¸õíÍ…Ù•…µ•É…MÑ…ÑÕÍô(€€€€€€€€€€€€€€€€€€€É•µ½Ù•Ñ¥½¸õíÉ•µ½Ù•…µ•É…ô(€€€€€€€€€€€€€€€€€€€¥Í•µ¼õí¥Í•µ½ô(€€€€€€€€€€€€€€€€€€€±…¹Õ…”õí±…¹Õ…•ô(€€€€€€€€€€€€€€€€€€¼ø(€€€€€€€€€€€€€€€€¤¥ô(€€€€€€€€€€€€€€ð½Ñ‰½‘äø(€€€€€€€€€€€€ð½Ñ…‰±”ø(€€€€€€€€€€ð½‘¥Øø(€€€€€€€€¤€è€ (€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰Áà´ØÁä´ÄÀˆø(€€€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É½Õ¹‘•µlÈÑÁát‰½É‘•È‰½É‘•Èµ‘…Í¡•‰½É‘•ÈµÝ¡¥Ñ”¼ÄÀ‰œµÝ¡¥Ñ”¼ÔÀ´àˆø(€€€€€€€€€€€€€€ñ Ì±…ÍÍ9…µ”ô‰Ñ•áÐµ‰…Í”™½¹Ðµµ•‘¥Õ´Ñ•áÐµÝ¡¥Ñ”ˆø(€€€€€€€€€€€€€€€íÑ•áÐ¹¹½…µ•É…Í%¹M½Á•Q¥Ñ±•ô(€€€€€€€€€€€€€€ð½ Ìø(€€€€€€€€€€€€€€ñÀ±…ÍÍ9…µ”ô‰µÐ´Èµ…àµÜ´Éá°Ñ•áÐµÍ´±•…‘¥¹œ´ØÑ•áÐµÝ¡¥Ñ”¼Øàˆø(€€€€€€€€€€€€€€€íÑ•áÐ¹¹½…µ•É…Í%¹M½Á•Q•áÑô(€€€€€€€€€€€€€€ð½Àø(€€€€€€€€€€€€ð½‘¥Øø(€€€€€€€€€€ð½‘¥Øø(€€€€€€€€¥ô((€€€€€€€í¡•…±Ñ¡IÕ±•!¥¹Ð€ü€ (€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰‰½É‘•ÈµÐ‰½É‘•ÈµÝ¡¥Ñ”¼àÁà´ØÁä´ÌÑ•áÐµáÌÑ•áÐµÝ¡¥Ñ”¼ÐÔˆø(€€€€€€€€€€€íÑ•áÐ¹¡•…±Ñ¡IÕ±•ÍAÉ•™¥áôí¡•…±Ñ¡IÕ±•!¥¹Ñô(€€€€€€€€€€ð½‘¥Øø(€€€€€€€€¤€è¹Õ±±ô(€€€€€€ð½Í•Ñ¥½¸ø((€€€€€€ñ…µ•É…!•…±Ñ¡5…À(€€€€€€€…µ•É…ÌõíÉ½ÝÍô(€€€€€€€±…¹Õ…”õí±…¹Õ…•ô(€€€€€€€‰½Õ¹‘…Éå•½)Í½¸õí‰½Õ¹‘…Éå•½)Í½¹ô(€€€€€€€µ…Á=‰©•ÑÌõíµ…Á=‰©•ÑÍô(€€€€€€¼ø(€€€€ð½µ…¥¸ø(€€¤ì)ô(
+// src/app/cameras/health/page.tsx #16
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { revalidatePath } from "next/cache";
+import { cookies } from "next/headers";
+import { redirectIfDemoWrite } from "@/lib/auth";
+import { requirePathAccess } from "@/lib/authz";
+import { supabaseServer } from "@/lib/supabaseServer";
+import { canCreateCamera } from "@/lib/billing/subscriptionPolicy";
+import {
+  resolveRevierScope,
+  type RevierOption,
+} from "@/lib/intelligence/revierScope";
+import {
+  LOCALE_COOKIE,
+  resolveLanguage,
+  type AppLanguage,
+} from "@/lib/i18n";
+import CameraTableRow from "./CameraTableRow";
+import CameraHealthMap from "./CameraHealthMap";
+import type { BoundaryGeoJson, CameraMapObjectItem } from "../CameraMap";
+
+type SearchParams = {
+  revier?: string;
+  changed?: string;
+  removed?: string;
+  demo_read_only?: string;
+};
+
+type RevierRow = {
+  id: string;
+  name: string;
+};
+
+type CameraIngestConfigRow = {
+  method: string | null;
+  is_active: boolean | null;
+  smtp_alias: string | null;
+  ftp_username: string | null;
+  imei: string | null;
+  ftp_password: string | null;
+  ftp_inbox_path: string | null;
+  manual_label: string | null;
+  notes: string | null;
+  ingest_token: string | null;
+  vendor: string | null;
+  external_key: string | null;
+  provisioning_status: string | null;
+  ftp_host: string | null;
+  ftp_port: number | null;
+  provisioned_at: string | null;
+  deprovisioned_at: string | null;
+  last_provisioning_error: string | null;
+};
+
+type CameraBaseRow = {
+  id: string;
+  name: string;
+  revier_id: string;
+  import_method: string | null;
+  technical_name: string | null;
+  is_active: boolean;
+  location_name: string | null;
+  latitude: number | null;
+  longitude: number | null;
+  direction_deg: number | null;
+  notes: string | null;
+  reviers: { name: string } | { name: string }[] | null;
+  camera_ingest_configs: CameraIngestConfigRow[] | null;
+};
+
+type CameraHealthRow = {
+  id: string;
+  last_seen_at: string | null;
+  stale_after_minutes: number;
+  offline_after_minutes: number;
+  health_status: "online" | "stale" | "offline" | "unknown" | string;
+};
+
+type CameraHealthListRow = {
+  id: string;
+  name: string;
+  revier_id: string;
+  revier_name: string;
+  import_method: string | null;
+  technical_name: string | null;
+  is_active: boolean;
+  location_name: string | null;
+  latitude: number | null;
+  longitude: number | null;
+  direction_deg: number | null;
+  notes: string | null;
+  last_seen_at: string | null;
+  stale_after_minutes: number;
+  offline_after_minutes: number;
+  health_status: "online" | "stale" | "offline" | "unknown" | string;
+  config_method: string | null;
+  config_is_active: boolean | null;
+  config_smtp_alias: string | null;
+  config_ftp_username: string | null;
+  config_imei: string | null;
+  config_ftp_password: string | null;
+  config_ftp_inbox_path: string | null;
+  config_manual_label: string | null;
+  config_notes: string | null;
+  config_ingest_token: string | null;
+  config_vendor: string | null;
+  config_external_key: string | null;
+  config_provisioning_status: string | null;
+  config_ftp_host: string | null;
+  config_ftp_port: number | null;
+  config_provisioned_at: string | null;
+  config_deprovisioned_at: string | null;
+  config_last_provisioning_error: string | null;
+};
+
+type HealthRuleRow = {
+  methodKey: string;
+  methodLabel: string;
+  staleAfterMinutes: number;
+  offlineAfterMinutes: number;
+};
+
+type RevierBoundaryRow = {
+  geometry: unknown;
+};
+
+type RevierMapObjectRow = CameraMapObjectItem & {
+  revier_id: string;
+};
+
+type CameraMutationRow = {
+  id: string;
+  organization_id: string;
+  is_active: boolean;
+};
+
+type SubscriptionPolicyRow = {
+  status: "trialing" | "active" | "past_due" | "canceled" | "expired";
+  trial_ends_at: string | null;
+  current_period_end: string | null;
+  max_cameras: number;
+  max_members: number;
+};
+
+function t(language: AppLanguage) {
+  if (language === "en") {
+    return {
+      eyebrow: "Camera status",
+      title: "Camera status",
+      intro:
+        "Monitor the cameras of the active organization within the current ground scope.",
+      activeOrganizationNotFound: "Active organization not found.",
+      loadGroundsFailed: "Failed to load grounds:",
+      loadCamerasFailed: "Failed to load cameras:",
+      loadHealthFailed: "Failed to load camera status:",
+      noActiveGrounds:
+        "There are currently no active grounds for the active organization.",
+      demoReadOnly: "Demo mode: changes are disabled.",
+      statusSaved: "Camera was saved.",
+      cameraRemoved: "Camera was permanently removed.",
+      cameraListTitle: "Camera list",
+      cameraListText:
+        "Visible cameras of the active organization within the valid ground scope.",
+      addCamera: "Add camera",
+      noCamerasInScopeTitle: "No cameras in current scope",
+      noCamerasInScopeText:
+        "There are no cameras in the current ground scope.",
+      online: "Online",
+      stale: "Stale",
+      offline: "Offline",
+      unknown: "Unknown",
+      onlineText: "Cameras with a recent signal inside the online window.",
+      staleText: "Cameras with a delayed but not yet critical status.",
+      offlineText: "Cameras without signal beyond the offline window.",
+      unknownText: "Cameras without a usable last signal.",
+      cameraCol: "Camera",
+      groundCol: "Location",
+      methodCol: "Method",
+      healthCol: "Health",
+      statusCol: "Status",
+      lastFeedCol: "Ingest",
+      configCol: "Config",
+      locationCol: "Location",
+      actionsCol: "Actions",
+      healthRulesPrefix: "* Health rules in current scope:",
+      staleFrom: "stale from",
+      offlineFrom: "offline from",
+      min: "min",
+      justNow: "just now",
+      agoMin: "min ago",
+      agoHour: "h ago",
+      agoDay: "d ago",
+      active: "Active",
+      disabled: "Disabled",
+      manual: "Manual",
+      allMethods: "All methods",
+      targetCameraMissing: "Missing target camera.",
+      invalidTargetStatus: "Invalid target status.",
+      targetCameraNotFound: "Target camera not found.",
+      actorNotAllowed: "Only owner or admin can manage cameras.",
+      activeOrganizationRequired: "Active organization context required",
+      activeOrganizationMissing: "Active organization not found",
+      loadTargetCameraFailed: "Failed to load target camera:",
+      saveCameraStatusFailed: "Failed to save camera status:",
+      removeCameraFailed: "Failed to remove camera:",
+      noSubscriptionFound: "No subscription found for active organization",
+      loadSubscriptionPolicyFailed: "Failed to load subscription camera policy:",
+      loadActiveCameraUsageFailed: "Failed to load active camera usage:",
+    };
+  }
+
+  return {
+    eyebrow: "Kamerastatus",
+    title: "Kamerastatus",
+    intro:
+      "Ãœberwache hier die Kameras der aktiven Organisation im aktuellen Revier-Scope.",
+    activeOrganizationNotFound: "Aktive Organisation nicht gefunden.",
+    loadGroundsFailed: "Fehler beim Laden der Reviere:",
+    loadCamerasFailed: "Fehler beim Laden der Kameras:",
+    loadHealthFailed: "Fehler beim Laden des Kamerastatus:",
+    noActiveGrounds:
+      "FÃ¼r die aktive Organisation sind derzeit keine aktiven Reviere vorhanden.",
+    demoReadOnly: "Demo-Modus: Ã„nderungen sind deaktiviert.",
+    statusSaved: "Kamera wurde gespeichert.",
+    cameraRemoved: "Kamera wurde dauerhaft entfernt.",
+    cameraListTitle: "Kameraliste",
+    cameraListText:
+      "Sichtbare Kameras der aktiven Organisation im gÃ¼ltigen Revier-Scope.",
+    addCamera: "Kamera hinzufÃ¼gen",
+    noCamerasInScopeTitle: "Keine Kameras im aktuellen Scope",
+    noCamerasInScopeText:
+      "FÃ¼r den aktuellen Revier-Scope sind keine Kameras vorhanden.",
+    online: "Online",
+    stale: "Veraltet",
+    offline: "Offline",
+    unknown: "Unbekannt",
+    onlineText:
+      "Kameras mit aktuellem Lebenszeichen innerhalb des Online-Fensters.",
+    staleText:
+      "Kameras mit verspÃ¤tetem, aber noch nicht kritischem Status.",
+    offlineText:
+      "Kameras ohne Lebenszeichen jenseits des Offline-Fensters.",
+    unknownText:
+      "Kameras ohne verwertbares letztes Lebenszeichen.",
+    cameraCol: "Kamera",
+    groundCol: "Standort",
+    methodCol: "Methode",
+    healthCol: "Leben",
+    statusCol: "Status",
+    lastFeedCol: "Ingest",
+    configCol: "Config",
+    locationCol: "Ort",
+    actionsCol: "Aktionen",
+    healthRulesPrefix: "* Lebenszeichen-Regeln im aktuellen Scope:",
+    staleFrom: "veraltet ab",
+    offlineFrom: "offline ab",
+    min: "min",
+    justNow: "gerade eben",
+    agoMin: "vor {n} min",
+    agoHour: "vor {n} h",
+    agoDay: "vor {n} d",
+    active: "Aktiv",
+    disabled: "Deaktiviert",
+    manual: "Manuell",
+    allMethods: "Alle Methoden",
+    targetCameraMissing: "Fehlende Ziel-Kamera.",
+    invalidTargetStatus: "UngÃ¼ltiger Ziel-Status.",
+    targetCameraNotFound: "Ziel-Kamera nicht gefunden.",
+    actorNotAllowed: "Nur Owner oder Admin dÃ¼rfen Kameras verwalten.",
+    activeOrganizationRequired: "Aktiver Organisationskontext erforderlich",
+    activeOrganizationMissing: "Aktive Organisation nicht gefunden",
+    loadTargetCameraFailed: "Fehler beim Laden der Ziel-Kamera:",
+    saveCameraStatusFailed: "Fehler beim Speichern des Kamera-Status:",
+    removeCameraFailed: "Fehler beim Entfernen der Kamera:",
+    noSubscriptionFound: "Kein Abo fÃ¼r die aktive Organisation gefunden",
+    loadSubscriptionPolicyFailed: "Fehler beim Laden der Abo-Kameraregeln:",
+    loadActiveCameraUsageFailed:
+      "Fehler beim Laden der aktiven Kamera-Nutzung:",
+  };
+}
+
+const HEALTH_STALE_AFTER_MINUTES = 12 * 60;
+const HEALTH_OFFLINE_AFTER_MINUTES = 24 * 60;
+
+function deriveHealthStatus(lastSeenAt: string | null): CameraHealthRow["health_status"] {
+  if (!lastSeenAt) return "unknown";
+
+  const lastSeenTime = new Date(lastSeenAt).getTime();
+  if (!Number.isFinite(lastSeenTime)) return "unknown";
+
+  const diffMinutes = Math.floor((Date.now() - lastSeenTime) / 60000);
+
+  if (diffMinutes >= HEALTH_OFFLINE_AFTER_MINUTES) return "offline";
+  if (diffMinutes >= HEALTH_STALE_AFTER_MINUTES) return "stale";
+  return "online";
+}
+
+function formatRuleDuration(minutes: number, language: AppLanguage) {
+  const text = t(language);
+
+  if (minutes % 60 === 0) return `${minutes / 60} h`;
+  return `${minutes} ${text.min}`;
+}
+
+
+function extractRevierName(
+  value: { name: string } | { name: string }[] | null
+): string {
+  if (!value) return "â€”";
+  if (Array.isArray(value)) return value[0]?.name ?? "â€”";
+  return value.name ?? "â€”";
+}
+
+function firstConfig(
+  value: CameraIngestConfigRow[] | null | undefined
+): CameraIngestConfigRow | null {
+  if (!value || value.length === 0) return null;
+  return value[0] ?? null;
+}
+
+function buildHealthRules(
+  rows: CameraHealthListRow[],
+  language: AppLanguage
+): HealthRuleRow[] {
+  if (rows.length === 0) return [];
+
+  const text = t(language);
+
+  return [
+    {
+      methodKey: "all",
+      methodLabel: text.allMethods,
+      staleAfterMinutes: HEALTH_STALE_AFTER_MINUTES,
+      offlineAfterMinutes: HEALTH_OFFLINE_AFTER_MINUTES,
+    },
+  ];
+}
+
+function extractGeoJsonFeatures(geometry: unknown): unknown[] {
+  if (
+    typeof geometry !== "object" ||
+    geometry === null ||
+    !("type" in geometry)
+  ) {
+    return [];
+  }
+
+  const type = (geometry as { type?: unknown }).type;
+
+  if (type === "FeatureCollection") {
+    const features = (geometry as { features?: unknown }).features;
+    return Array.isArray(features) ? features : [];
+  }
+
+  if (type === "Feature") {
+    return [geometry];
+  }
+
+  return [];
+}
+
+function buildBoundaryGeoJson(boundaries: RevierBoundaryRow[]): BoundaryGeoJson {
+  return {
+    type: "FeatureCollection" as const,
+    features: boundaries.flatMap((boundary) =>
+      extractGeoJsonFeatures(boundary.geometry)
+    ),
+  } as BoundaryGeoJson;
+}
+
+function buildReturnUrl(params: {
+  revier?: string | null;
+  changed?: boolean;
+  removed?: boolean;
+  demoReadOnly?: boolean;
+}) {
+  const search = new URLSearchParams();
+
+  if (params.revier) search.set("revier", params.revier);
+  if (params.changed) search.set("changed", "1");
+  if (params.removed) search.set("removed", "1");
+  if (params.demoReadOnly) search.set("demo_read_only", "1");
+
+  const query = search.toString();
+  return query ? `/cameras/health?${query}` : "/cameras/health";
+}
+
+async function loadCameraForMutation(params: {
+  organizationId: string;
+  cameraId: string;
+}) {
+  const supabase = supabaseServer();
+
+  const { data, error } = await supabase
+    .from("cameras")
+    .select("id,organization_id,is_active")
+    .eq("organization_id", params.organizationId)
+    .eq("id", params.cameraId)
+    .maybeSingle();
+
+  if (error) {
+    throw new Error(`Failed to load target camera: ${error.message}`);
+  }
+
+  return (data as CameraMutationRow | null) ?? null;
+}
+
+async function saveCameraStatus(formData: FormData) {
+  "use server";
+
+  const ctx = await requirePathAccess("/cameras/health");
+  if (!ctx.user) {
+    throw new Error("Authenticated user required");
+  }
+
+  const cookieStore = await cookies();
+  const supabase = supabaseServer();
+
+  const { data: profileData } = await supabase
+    .from("profiles")
+    .select("preferred_language")
+    .eq("id", ctx.user.id)
+    .maybeSingle();
+
+  const language = resolveLanguage({
+    cookieLanguage: cookieStore.get(LOCALE_COOKIE)?.value,
+    profileLanguage: profileData?.preferred_language,
+  });
+
+  const text = t(language);
+
+  redirectIfDemoWrite(ctx, buildReturnUrl({ demoReadOnly: true }));
+
+  if (!ctx.activeMembership) {
+    throw new Error(text.activeOrganizationRequired);
+  }
+
+  const actorRole = ctx.activeMembership.role;
+  const activeOrganization = ctx.activeMembership.organizations;
+  const cameraId = String(formData.get("camera_id") ?? "").trim();
+  const nextStatus = String(formData.get("status") ?? "").trim();
+  const returnRevier = String(formData.get("return_revier") ?? "").trim();
+
+  if (!activeOrganization) {
+    throw new Error(text.activeOrganizationMissing);
+  }
+
+  if (!(actorRole === "owner" || actorRole === "admin")) {
+    throw new Error(text.actorNotAllowed);
+  }
+
+  if (!cameraId) {
+    throw new Error(text.targetCameraMissing);
+  }
+
+  if (!["active", "disabled"].includes(nextStatus)) {
+    throw new Error(text.invalidTargetStatus);
+  }
+
+  const targetCamera = await loadCameraForMutation({
+    organizationId: activeOrganization.id,
+    cameraId,
+  });
+
+  if (!targetCamera) {
+    throw new Error(text.targetCameraNotFound);
+  }
+
+  const nextIsActive = nextStatus === "active";
+
+  if (targetCamera.is_active === nextIsActive) {
+    revalidatePath("/cameras/health");
+    redirect(buildReturnUrl({ revier: returnRevier || null }));
+  }
+
+  if (!targetCamera.is_active && nextIsActive) {
+    const [subscriptionResult, activeCameraCountResult] = await Promise.all([
+      supabase
+        .from("organization_subscriptions")
+        .select("status,trial_ends_at,current_period_end,max_cameras,max_members")
+        .eq("organization_id", activeOrganization.id)
+        .maybeSingle<SubscriptionPolicyRow>(),
+
+      supabase
+        .from("cameras")
+        .select("id", { count: "exact", head: true })
+        .eq("organization_id", activeOrganization.id)
+        .eq("is_active", true),
+    ]);
+
+    if (subscriptionResult.error) {
+      throw new Error(
+        `${text.loadSubscriptionPolicyFailed} ${subscriptionResult.error.message}`
+      );
+    }
+
+    if (!subscriptionResult.data) {
+      throw new Error(text.noSubscriptionFound);
+    }
+
+    if (activeCameraCountResult.error) {
+      throw new Error(
+        `${text.loadActiveCameraUsageFailed} ${activeCameraCountResult.error.message}`
+      );
+    }
+
+    const cameraPolicy = canCreateCamera({
+      status: subscriptionResult.data.status,
+      trialEndsAt: subscriptionResult.data.trial_ends_at,
+      currentPeriodEnd: subscriptionResult.data.current_period_end,
+      maxCameras: subscriptionResult.data.max_cameras,
+      maxMembers: subscriptionResult.data.max_members,
+      currentCameraCount: activeCameraCountResult.count ?? 0,
+      activeMemberCount: 0,
+      openInviteCount: 0,
+    });
+
+    if (!cameraPolicy.allowed) {
+      throw new Error(cameraPolicy.message);
+    }
+  }
+
+  const { error } = await supabase
+    .from("cameras")
+    .update({ is_active: nextIsActive })
+    .eq("organization_id", activeOrganization.id)
+    .eq("id", cameraId);
+
+  if (error) {
+    throw new Error(`${text.saveCameraStatusFailed} ${error.message}`);
+  }
+
+  revalidatePath("/cameras/health");
+  revalidatePath("/cameras/new");
+  redirect(
+    buildReturnUrl({
+      revier: returnRevier || null,
+      changed: true,
+    })
+  );
+}
+
+async function removeCamera(formData: FormData) {
+  "use server";
+
+  const ctx = await requirePathAccess("/cameras/health");
+  if (!ctx.user) {
+    throw new Error("Authenticated user required");
+  }
+
+  const cookieStore = await cookies();
+  const supabase = supabaseServer();
+
+  const { data: profileData } = await supabase
+    .from("profiles")
+    .select("preferred_language")
+    .eq("id", ctx.user.id)
+    .maybeSingle();
+
+  const language = resolveLanguage({
+    cookieLanguage: cookieStore.get(LOCALE_COOKIE)?.value,
+    profileLanguage: profileData?.preferred_language,
+  });
+
+  const text = t(language);
+
+  redirectIfDemoWrite(ctx, buildReturnUrl({ demoReadOnly: true }));
+
+  if (!ctx.activeMembership) {
+    throw new Error(text.activeOrganizationRequired);
+  }
+
+  const actorRole = ctx.activeMembership.role;
+  const activeOrganization = ctx.activeMembership.organizations;
+  const cameraId = String(formData.get("camera_id") ?? "").trim();
+  const returnRevier = String(formData.get("return_revier") ?? "").trim();
+
+  if (!activeOrganization) {
+    throw new Error(text.activeOrganizationMissing);
+  }
+
+  if (!(actorRole === "owner" || actorRole === "admin")) {
+    throw new Error(text.actorNotAllowed);
+  }
+
+  if (!cameraId) {
+    throw new Error(text.targetCameraMissing);
+  }
+
+  const targetCamera = await loadCameraForMutation({
+    organizationId: activeOrganization.id,
+    cameraId,
+  });
+
+  if (!targetCamera) {
+    throw new Error(text.targetCameraNotFound);
+  }
+
+  const { error } = await supabase
+    .from("cameras")
+    .delete()
+    .eq("organization_id", activeOrganization.id)
+    .eq("id", cameraId);
+
+  if (error) {
+    throw new Error(`${text.removeCameraFailed} ${error.message}`);
+  }
+
+  revalidatePath("/cameras/health");
+  revalidatePath("/cameras/new");
+  redirect(
+    buildReturnUrl({
+      revier: returnRevier || null,
+      removed: true,
+    })
+  );
+}
+
+function PageHeader({
+  text,
+}: {
+  text: ReturnType<typeof t>;
+}) {
+  return (
+    <section className="rounded-[32px] border border-white/10 bg-[radial-gradient(circle_at_top_left,rgba(201,149,46,0.16),transparent_24%),linear-gradient(135deg,rgba(255,255,255,0.06),rgba(255,255,255,0.03))] p-6 backdrop-blur-sm">
+      <div className="text-xs font-medium uppercase tracking-[0.22em] text-amber-200/80">
+        {text.eyebrow}
+      </div>
+      <h1 className="mt-3 text-3xl font-semibold tracking-tight text-white">
+        {text.title}
+      </h1>
+      <p className="mt-2 max-w-3xl text-sm text-white/68">{text.intro}</p>
+    </section>
+  );
+}
+
+function StatCard({
+  title,
+  value,
+  text,
+}: {
+  title: string;
+  value: number;
+  text: string;
+}) {
+  return (
+    <div className="rounded-[28px] border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
+      <div className="text-sm text-white/50">{title}</div>
+      <div className="mt-2 text-3xl font-semibold text-white">{value}</div>
+      <p className="mt-2 text-sm text-white/68">{text}</p>
+    </div>
+  );
+}
+
+export default async function CamerasHealthPage(props: {
+  searchParams?: Promise<SearchParams> | SearchParams;
+}) {
+  const ctx = await requirePathAccess("/cameras/health");
+
+  if (!ctx.user) {
+    throw new Error("Authenticated user required");
+  }
+
+  const cookieStore = await cookies();
+  const supabase = supabaseServer();
+
+  const { data: profileData } = await supabase
+    .from("profiles")
+    .select("preferred_language")
+    .eq("id", ctx.user.id)
+    .maybeSingle();
+
+  const language = resolveLanguage({
+    cookieLanguage: cookieStore.get(LOCALE_COOKIE)?.value,
+    profileLanguage: profileData?.preferred_language,
+  });
+
+  const text = t(language);
+
+  if (!ctx.activeMembership) {
+    throw new Error(text.activeOrganizationRequired);
+  }
+
+  const activeOrganization = ctx.activeMembership.organizations;
+  const actorRole = ctx.activeMembership.role;
+  const canManageCameras = actorRole === "owner" || actorRole === "admin";
+  const isDemo = ctx.isDemo;
+
+  const searchParams = props?.searchParams
+    ? await Promise.resolve(props.searchParams)
+    : undefined;
+
+  const rawRevier = searchParams?.revier;
+  const changed = searchParams?.changed === "1";
+  const removed = searchParams?.removed === "1";
+  const demoReadOnly = searchParams?.demo_read_only === "1";
+
+  if (!activeOrganization) {
+    return (
+      <main className="space-y-8">
+        <PageHeader text={text} />
+        <div className="rounded-[24px] border border-rose-300/20 bg-rose-300/10 p-4 text-sm text-rose-100">
+          {text.activeOrganizationNotFound}
+        </div>
+      </main>
+    );
+  }
+
+  const { data: reviersData, error: reviersError } = await supabase
+    .from("reviers")
+    .select("id,name")
+    .eq("organization_id", activeOrganization.id)
+    .eq("status", "active")
+    .order("name", { ascending: true });
+
+  if (reviersError) {
+    return (
+      <main className="space-y-8">
+        <PageHeader text={text} />
+        <div className="rounded-[24px] border border-rose-300/20 bg-rose-300/10 p-4 text-sm text-rose-100">
+          {text.loadGroundsFailed} {reviersError.message}
+        </div>
+      </main>
+    );
+  }
+
+  const reviers = (reviersData ?? []) as RevierRow[];
+  const allowedReviers: RevierOption[] = reviers.map((revier) => ({
+    id: revier.id,
+    name: revier.name,
+  }));
+  const revierScope = resolveRevierScope(rawRevier, allowedReviers);
+  const allowedRevierIds = allowedReviers.map((revier) => revier.id);
+
+  if (allowedRevierIds.length === 0) {
+    return (
+      <main className="space-y-8">
+        <PageHeader text={text} />
+
+        <div className="rounded-[24px] border border-white/10 bg-white/5 p-4 text-sm text-white/68">
+          {text.noActiveGrounds}
+        </div>
+      </main>
+    );
+  }
+
+  let camerasQuery = supabase
+    .from("cameras")
+    .select(`
+      id,
+      name,
+      revier_id,
+      import_method,
+      technical_name,
+      is_active,
+      location_name,
+      latitude,
+      longitude,
+      direction_deg,
+      notes,
+      reviers(name),
+      camera_ingest_configs(
+        method,
+        is_active,
+        smtp_alias,
+        ftp_username,
+        imei,
+        ftp_password,
+        ftp_inbox_path,
+        manual_label,
+        notes,
+        ingest_token,
+        vendor,
+        external_key,
+        provisioning_status,
+        ftp_host,
+        ftp_port,
+        provisioned_at,
+        deprovisioned_at,
+        last_provisioning_error
+      )
+    `)
+    .eq("organization_id", activeOrganization.id)
+    .order("name", { ascending: true });
+
+  camerasQuery =
+    revierScope.type === "single"
+      ? camerasQuery.eq("revier_id", revierScope.revierId)
+      : camerasQuery.in("revier_id", allowedRevierIds);
+
+  const { data: camerasData, error: camerasError } = await camerasQuery;
+
+  if (camerasError) {
+    return (
+      <main className="space-y-8">
+        <PageHeader text={text} />
+        <div className="rounded-[24px] border border-rose-300/20 bg-rose-300/10 p-4 text-sm text-rose-100">
+          {text.loadCamerasFailed} {camerasError.message}
+        </div>
+      </main>
+    );
+  }
+
+  const cameraBaseRows = (camerasData ?? []) as CameraBaseRow[];
+  const cameraIds = cameraBaseRows.map((camera) => camera.id);
+
+  let healthRows: CameraHealthRow[] = [];
+
+  if (cameraIds.length > 0) {
+    const { data: healthData, error: healthError } = await supabase
+      .from("camera_health")
+      .select(
+        "id,last_seen_at,stale_after_minutes,offline_after_minutes,health_status"
+      )
+      .in("id", cameraIds);
+
+    if (healthError) {
+      return (
+        <main className="space-y-8">
+          <PageHeader text={text} />
+          <div className="rounded-[24px] border border-rose-300/20 bg-rose-300/10 p-4 text-sm text-rose-100">
+            {text.loadHealthFailed} {healthError.message}
+          </div>
+        </main>
+      );
+    }
+
+    healthRows = (healthData ?? []) as CameraHealthRow[];
+  }
+
+  const healthById = new Map(healthRows.map((row) => [row.id, row]));
+
+  const rows: CameraHealthListRow[] = cameraBaseRows.map((camera) => {
+    const health = healthById.get(camera.id);
+    const config = firstConfig(camera.camera_ingest_configs);
+
+    return {
+      id: camera.id,
+      name: camera.name,
+      revier_id: camera.revier_id,
+      revier_name: extractRevierName(camera.reviers),
+      import_method: camera.import_method,
+      technical_name: camera.technical_name ?? null,
+      is_active: camera.is_active,
+      location_name: camera.location_name ?? null,
+      latitude: camera.latitude ?? null,
+      longitude: camera.longitude ?? null,
+      direction_deg: camera.direction_deg ?? null,
+      notes: camera.notes ?? null,
+      last_seen_at: health?.last_seen_at ?? null,
+      stale_after_minutes: HEALTH_STALE_AFTER_MINUTES,
+      offline_after_minutes: HEALTH_OFFLINE_AFTER_MINUTES,
+      health_status: deriveHealthStatus(health?.last_seen_at ?? null),
+      config_method: config?.method ?? null,
+      config_is_active: config?.is_active ?? null,
+      config_smtp_alias: config?.smtp_alias ?? null,
+      config_ftp_username: config?.ftp_username ?? null,
+      config_imei: config?.imei ?? null,
+      config_ftp_password: config?.ftp_password ?? null,
+      config_ftp_inbox_path: config?.ftp_inbox_path ?? null,
+      config_manual_label: config?.manual_label ?? null,
+      config_notes: config?.notes ?? null,
+      config_ingest_token: config?.ingest_token ?? null,
+      config_vendor: config?.vendor ?? null,
+      config_external_key: config?.external_key ?? null,
+      config_provisioning_status: config?.provisioning_status ?? null,
+      config_ftp_host: config?.ftp_host ?? null,
+      config_ftp_port: config?.ftp_port ?? null,
+      config_provisioned_at: config?.provisioned_at ?? null,
+      config_deprovisioned_at: config?.deprovisioned_at ?? null,
+      config_last_provisioning_error: config?.last_provisioning_error ?? null,
+    };
+  });
+
+  const scopedRevierIds =
+    revierScope.type === "single" ? [revierScope.revierId] : allowedRevierIds;
+
+  const { data: boundariesData, error: boundariesError } = await supabase
+    .from("revier_boundaries")
+    .select("geometry")
+    .eq("organization_id", activeOrganization.id)
+    .in("revier_id", scopedRevierIds);
+
+  if (boundariesError) {
+    return (
+      <main className="space-y-8">
+        <PageHeader text={text} />
+        <div className="rounded-[24px] border border-rose-300/20 bg-rose-300/10 p-4 text-sm text-rose-100">
+          {boundariesError.message}
+        </div>
+      </main>
+    );
+  }
+
+  const boundaryGeoJson = buildBoundaryGeoJson(
+    (boundariesData ?? []) as RevierBoundaryRow[]
+  );
+
+  const { data: mapObjectsData, error: mapObjectsError } = await supabase
+    .from("revier_map_objects")
+    .select("id,revier_id,type,name,description,latitude,longitude,status")
+    .eq("organization_id", activeOrganization.id)
+    .in("revier_id", scopedRevierIds)
+    .order("name", { ascending: true });
+
+  if (mapObjectsError) {
+    return (
+      <main className="space-y-8">
+        <PageHeader text={text} />
+        <div className="rounded-[24px] border border-rose-300/20 bg-rose-300/10 p-4 text-sm text-rose-100">
+          {mapObjectsError.message}
+        </div>
+      </main>
+    );
+  }
+
+  const mapObjects = (mapObjectsData ?? []) as RevierMapObjectRow[];
+
+  const onlineCount = rows.filter((row) => row.health_status === "online").length;
+  const staleCount = rows.filter((row) => row.health_status === "stale").length;
+  const offlineCount = rows.filter((row) => row.health_status === "offline").length;
+  const unknownCount = rows.filter((row) => row.health_status === "unknown").length;
+
+  const healthRules = buildHealthRules(rows, language);
+  const healthRuleHint =
+    healthRules.length > 0
+      ? healthRules
+          .map(
+            (rule) =>
+              `${rule.methodLabel}: ${text.staleFrom} ${formatRuleDuration(rule.staleAfterMinutes, language)}, ${text.offlineFrom} ${formatRuleDuration(rule.offlineAfterMinutes, language)}`
+          )
+          .join(" Â· ")
+      : null;
+
+  return (
+    <main className="space-y-8">
+      <PageHeader text={text} />
+
+      {demoReadOnly ? (
+        <section className="rounded-[24px] border border-amber-300/20 bg-amber-300/10 p-4">
+          <p className="text-sm text-amber-100">{text.demoReadOnly}</p>
+        </section>
+      ) : null}
+
+      {changed ? (
+        <section className="rounded-[24px] border border-emerald-300/20 bg-emerald-300/10 p-4">
+          <p className="text-sm text-emerald-100">{text.statusSaved}</p>
+        </section>
+      ) : null}
+
+      {removed ? (
+        <section className="rounded-[24px] border border-emerald-300/20 bg-emerald-300/10 p-4">
+          <p className="text-sm text-emerald-100">{text.cameraRemoved}</p>
+        </section>
+      ) : null}
+
+      <section className="grid gap-4 md:grid-cols-4">
+        <StatCard title={text.online} value={onlineCount} text={text.onlineText} />
+        <StatCard title={text.stale} value={staleCount} text={text.staleText} />
+        <StatCard title={text.offline} value={offlineCount} text={text.offlineText} />
+        <StatCard title={text.unknown} value={unknownCount} text={text.unknownText} />
+      </section>
+
+      <section className="rounded-[28px] border border-white/10 bg-white/5 backdrop-blur-sm">
+        <div className="flex items-center justify-between border-b border-white/8 px-6 py-4">
+          <div>
+            <h2 className="text-lg font-medium text-white">
+              {text.cameraListTitle}
+            </h2>
+            <p className="mt-1 text-sm text-white/65">{text.cameraListText}</p>
+          </div>
+
+          <Link
+            href="/cameras/new"
+            className="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-white/78 hover:border-amber-300/20 hover:bg-white/8 hover:text-white"
+          >
+            {text.addCamera}
+          </Link>
+        </div>
+
+        {rows.length > 0 ? (
+          <div className="overflow-x-auto">
+            <table className="min-w-full text-sm">
+              <thead className="bg-white/5 text-left text-white/55">
+                <tr>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.cameraCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.groundCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.methodCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.statusCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.healthCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.lastFeedCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.configCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap">
+                    {text.locationCol}
+                  </th>
+                  <th className="px-6 py-3 font-medium whitespace-nowrap text-right">
+                    {text.actionsCol}
+                  </th>
+                </tr>
+              </thead>
+
+              <tbody>
+                {rows.map((row) => (
+                  <CameraTableRow
+                    key={row.id}
+                    row={row}
+                    canManageCameras={canManageCameras}
+                    returnRevier={rawRevier ?? ""}
+                    saveAction={saveCameraStatus}
+                    removeAction={removeCamera}
+                    isDemo={isDemo}
+                    language={language}
+                  />
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <div className="px-6 py-10">
+            <div className="rounded-[24px] border border-dashed border-white/10 bg-white/5 p-8">
+              <h3 className="text-base font-medium text-white">
+                {text.noCamerasInScopeTitle}
+              </h3>
+              <p className="mt-2 max-w-2xl text-sm leading-6 text-white/68">
+                {text.noCamerasInScopeText}
+              </p>
+            </div>
+          </div>
+        )}
+
+        {healthRuleHint ? (
+          <div className="border-t border-white/8 px-6 py-3 text-xs text-white/45">
+            {text.healthRulesPrefix} {healthRuleHint}
+          </div>
+        ) : null}
+      </section>
+
+      <CameraHealthMap
+        cameras={rows}
+        language={language}
+        boundaryGeoJson={boundaryGeoJson}
+        mapObjects={mapObjects}
+      />
+    </main>
+  );
+}
