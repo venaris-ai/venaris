@@ -194,6 +194,7 @@ async function provisionFtpOnHetzner(params: {
   }
 
   return resp.json().catch(() => ({}));
+}
 
 async function provisionFtpsOnHetzner(params: {
   technicalName: string;
@@ -224,7 +225,6 @@ async function provisionFtpsOnHetzner(params: {
     throw new Error(`hetzner ftps provisioning failed ${resp.status}: ${text.slice(0, 800)}`);
   }
   return resp.json() as Promise<{ encryptedPassword?: string }>;
-}
 }
 
 export async function POST(req: NextRequest) {
